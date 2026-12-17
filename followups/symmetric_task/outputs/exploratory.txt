@@ -1,0 +1,61 @@
+EXPLORATORY: not preregistered. Log-odds inversion costs, 95% bootstrap CIs (2,000 draws).
+
+=== mooney ===
+Reference run (FACE or OBJECT), cost per category:
+  face   0.873 [0.691, 1.074]
+  car    0.475 [0.222, 0.732]
+  house  0.226 [0.106, 0.352]
+  chair  0.093 [-0.057, 0.230]
+  tv     0.049 [-0.071, 0.173]
+  pooled objects 0.210 [0.125, 0.289]
+S over all four face pairs: 0.113 [-0.129, 0.364], p = 0.3400
+Face cost, symmetric task, passing pairs: 1.075 [0.872, 1.281]
+Face cost, symmetric task, all four pairs: 0.858 [0.687, 1.030]
+
+=== gray ===
+Reference run (FACE or OBJECT), cost per category:
+  face   0.670 [0.547, 0.801]
+  car    -0.691 [-0.782, -0.600]
+  house  -0.254 [-0.360, -0.147]
+  chair  0.508 [0.362, 0.658]
+  tv     0.158 [0.089, 0.230]
+  pooled objects -0.070 [-0.123, -0.018]
+S over all four face pairs: 0.133 [-0.028, 0.295], p = 0.1020
+Face cost, symmetric task, passing pairs: 0.978 [0.854, 1.116]
+Face cost, symmetric task, all four pairs: 0.727 [0.622, 0.838]
+
+=== REPRESENTATION (analysis half; fractions of separation) ===
+Representational margin (from frozen analysis): +/-0.0411
+lm13 mooney pair-axis FIE 0.119 [0.096, 0.141] (90% CI [0.100, 0.138], p = 0.0005); C_face 0.129 [0.108, 0.149]; C_partner 0.010 [0.001, 0.018]
+lm13 mooney paper-axis FIE 0.165 [0.135, 0.191]; C_face 0.180 [0.152, 0.205]; C_obj 0.015 [0.007, 0.024]
+lm13 gray   pair-axis FIE 0.021 [0.003, 0.039] (90% CI [0.007, 0.036], p = 0.0180); C_face 0.071 [0.057, 0.086]; C_partner 0.050 [0.040, 0.060]
+lm13 gray   paper-axis FIE 0.178 [0.160, 0.195]; C_face 0.141 [0.124, 0.156]; C_obj -0.037 [-0.044, -0.031]
+enc27 mooney pair-axis FIE 0.065 [0.047, 0.083] (90% CI [0.050, 0.080], p = 0.0005); C_face 0.082 [0.066, 0.097]; C_partner 0.017 [0.009, 0.026]
+enc27 gray   pair-axis FIE -0.049 [-0.069, -0.030] (90% CI [-0.066, -0.033], p = 0.0005); C_face 0.048 [0.034, 0.062]; C_partner 0.097 [0.083, 0.111]
+
+Per-site point estimates, mean over passing face pairs (pair axes) and paper axis (ref run):
+       mooney_pair  mooney_pair_Cface  mooney_pair_Cpartner  mooney_paper  gray_pair  gray_pair_Cface  gray_pair_Cpartner  gray_paper
+site                                                                                                                                 
+lm0          0.051              0.070                 0.019         0.116     -0.001            0.094               0.095       0.220
+lm1          0.013              0.031                 0.018         0.054     -0.061            0.036               0.097       0.098
+lm2          0.009              0.032                 0.023         0.061     -0.067            0.024               0.091       0.104
+lm3         -0.022              0.011                 0.033         0.031     -0.093            0.004               0.097       0.051
+lm4         -0.021              0.009                 0.030         0.036     -0.134           -0.026               0.108       0.018
+lm5         -0.034             -0.004                 0.030         0.043     -0.108            0.011               0.120       0.081
+lm6         -0.006              0.024                 0.030         0.066     -0.131           -0.013               0.118       0.039
+lm7          0.026              0.049                 0.022         0.087     -0.124           -0.004               0.120       0.070
+lm8          0.047              0.069                 0.021         0.099     -0.076            0.023               0.098       0.073
+lm9          0.053              0.075                 0.023         0.106     -0.059            0.042               0.102       0.110
+lm10         0.037              0.060                 0.024         0.107     -0.058            0.044               0.102       0.141
+lm11         0.030              0.055                 0.024         0.089     -0.016            0.065               0.081       0.142
+lm12         0.051              0.072                 0.020         0.100      0.010            0.062               0.051       0.143
+lm13         0.119              0.129                 0.010         0.165      0.021            0.071               0.050       0.178
+lm14         0.122              0.133                 0.010         0.172      0.015            0.062               0.046       0.209
+lm15         0.104              0.116                 0.012         0.131     -0.016            0.039               0.055       0.136
+lm16         0.114              0.124                 0.010         0.115     -0.047            0.029               0.076       0.086
+lm17         0.128              0.134                 0.007         0.138     -0.040            0.024               0.064       0.123
+lm18         0.147              0.149                 0.002         0.137      0.025            0.052               0.028       0.150
+enc0        -0.629             -0.129                 0.500           NaN     -0.530           -0.125               0.405         NaN
+enc9         0.009              0.015                 0.006           NaN      0.069            0.100               0.031         NaN
+enc18        0.092              0.107                 0.015           NaN     -0.016            0.041               0.057         NaN
+enc27        0.065              0.082                 0.017           NaN     -0.049            0.048               0.097         NaN

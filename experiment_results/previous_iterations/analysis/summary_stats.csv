@@ -1,0 +1,9 @@
+metric,value
+overall_accuracy,0.784
+face_accuracy,0.6455445544554456
+object_accuracy,0.9252525252525252
+mean_face_prob_faces,0.45177403199786115
+mean_face_prob_objects,0.15846755234334992
+n_face_stimuli,505.0
+n_object_stimuli,495.0
+n_total,1000.0

@@ -1,0 +1,63 @@
+== pixels
+ model                         statistic  estimate  ci_low  ci_high     p equivalent_to_0
+pixels                          A L gray     0.666   0.055    1.284 0.036           False
+pixels                       A L noise40     0.601   0.012    1.207 0.047           False
+pixels                       A L noise90     0.624   0.126    1.132 0.018           False
+pixels                      A L noise120     0.473   0.019    0.949 0.043           False
+pixels                      A L noise160     0.272  -0.142    0.699 0.188           False
+pixels                   A L contrast0p3     0.194   0.008    0.381 0.043           False
+pixels                  A L contrast0p15     0.103   0.009    0.199 0.039            True
+pixels                  A L contrast0p11     0.071  -0.001    0.145 0.052            True
+pixels                  A L contrast0p08     0.055   0.001    0.110 0.049            True
+pixels                         A L blur2     0.630   0.061    1.211 0.029           False
+pixels                         A L blur4     0.585   0.102    1.088 0.021           False
+pixels                         A L blur6     0.570   0.154    1.005 0.007           False
+pixels                         A L blur8     0.566   0.208    0.943 0.004           False
+pixels                        A L mooney     1.028  -0.383    2.417 0.161           False
+pixels             A1 L noise90 - L gray    -0.042  -0.301    0.217 0.741             NaN
+pixels                      A2 L noise90     0.624   0.126    1.132 0.018           False
+pixels     A2 ratio L noise90 / L mooney     0.607  -2.074    3.269 0.147             NaN
+pixels                   B1 T mooney rot    -0.187  -2.964    2.691 0.903           False
+pixels               B3 P - M mooney rot     0.618  -0.995    2.162 0.456           False
+pixels  B face cost corrected mooney rot     0.431  -1.099    2.085 0.600             NaN
+pixels  B mono cost corrected mooney rot     0.618  -0.995    2.162 0.456             NaN
+pixels                     B1 T gray rot    -0.079  -1.272    1.123 0.897           False
+pixels                 B3 P - M gray rot     0.350  -0.339    1.075 0.338           False
+pixels    B face cost corrected gray rot     0.271  -0.382    0.949 0.412             NaN
+pixels    B mono cost corrected gray rot     0.350  -0.339    1.075 0.338             NaN
+pixels                  B1 T mooney refl    -0.232  -2.914    2.520 0.896           False
+pixels              B3 P - M mooney refl     0.150  -1.411    1.751 0.868           False
+pixels B face cost corrected mooney refl    -0.082  -1.558    1.422 0.916             NaN
+pixels B mono cost corrected mooney refl     0.150  -1.411    1.751 0.868             NaN
+pixels                    B1 T gray refl     0.151  -0.876    1.191 0.792           False
+pixels                B3 P - M gray refl     0.124  -0.497    0.766 0.683           False
+pixels   B face cost corrected gray refl     0.276  -0.285    0.861 0.363             NaN
+pixels   B mono cost corrected gray refl     0.124  -0.497    0.766 0.683             NaN
+pixels          B2 T mooney rot, matched    -0.265  -3.139    2.626 0.857           False
+
+B2 matching: {'pairs': 338, 'smd_matching': np.float32(-0.00035303875), 'smd_realisation1': np.float32(-0.1202318), 'smd_unmatched_r2': np.float32(-0.13039751)}
+Holm-adjusted confirmatory p: {'A1': 1, 'B1': 1}
+
+    stimulus     L    FIE  delta_F  delta_O  auc_up  auc_rot  auc_drop  model
+        gray 0.666  0.024    0.345   -0.321   0.594    0.538     0.056 pixels
+     noise40 0.601 -0.002    0.300   -0.301   0.579    0.525     0.054 pixels
+     noise90 0.624 -0.068    0.278   -0.346   0.590    0.525     0.065 pixels
+    noise120 0.473  0.037    0.255   -0.218   0.596    0.541     0.055 pixels
+    noise160 0.272 -0.017    0.128   -0.145   0.585    0.550     0.034 pixels
+ contrast0p3 0.194  0.022    0.108   -0.086   0.635    0.583     0.052 pixels
+contrast0p15 0.103  0.006    0.055   -0.049   0.651    0.603     0.047 pixels
+contrast0p11 0.071 -0.003    0.034   -0.037   0.648    0.613     0.035 pixels
+contrast0p08 0.055  0.011    0.033   -0.022   0.661    0.627     0.034 pixels
+       blur2 0.630  0.058    0.344   -0.286   0.600    0.545     0.055 pixels
+       blur4 0.585  0.105    0.345   -0.240   0.614    0.553     0.061 pixels
+       blur6 0.570  0.142    0.356   -0.214   0.627    0.555     0.072 pixels
+       blur8 0.566  0.156    0.361   -0.205   0.637    0.552     0.084 pixels
+      mooney 1.028 -0.061    0.484   -0.544   0.529    0.487     0.042 pixels
+
+== clipped pixels
+  condition  clipped_fraction
+    gray_up            0.0028
+ noise40_up            0.0500
+ noise90_up            0.2193
+noise120_up            0.3298
+noise160_up            0.4492

@@ -1,0 +1,17 @@
+folder,variant,p_face,source
+45404,gray,0.9623,activations_20260212_093919_metadata.csv
+45404,mooney,0.9572,activations_20260212_093919_metadata.csv
+45404,flipped_gray,0.8992,activations_20260212_093919_metadata.csv
+45404,flipped,0.7085,activations_20260212_093919_metadata.csv
+45404,scrambled_gray,0.9408,activations_20260212_093919_metadata.csv
+45404,scrambled,0.533,activations_20260212_093919_metadata.csv
+45404,scrambled_flipped_gray,0.9636,activations_20260212_093919_metadata.csv
+45404,scrambled_flipped,0.3355,activations_20260212_093919_metadata.csv
+cups_006,gray,0.0055,"rerun of 05 settings, 2026-12-17"
+cups_006,flipped_gray,0.0056,"rerun of 05 settings, 2026-12-17"
+cups_006,mooney,0.22,"rerun of 05 settings, 2026-12-17"
+cups_006,flipped,0.2079,"rerun of 05 settings, 2026-12-17"
+cups_006,scrambled_gray,0.0234,"rerun of 05 settings, 2026-12-17"
+cups_006,scrambled_flipped_gray,0.1042,"rerun of 05 settings, 2026-12-17"
+cups_006,scrambled,0.6317,"rerun of 05 settings, 2026-12-17"
+cups_006,scrambled_flipped,0.3099,"rerun of 05 settings, 2026-12-17"

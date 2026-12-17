@@ -1,0 +1,96 @@
+6000 images on mps: 2000 calibration, 4000 analysis
+
+== Standardised units (as in the paper)
+                 features  sep_d  fie_gray  cost_face_gray  cost_obj_gray  fie_mooney    amp  fie_gray_scr  fie_mooney_scr
+PaliGemma stage 0 (paper)  6.390     0.473           0.435         -0.038       0.346 -0.127         0.155           0.020
+                   pixels  1.444     0.348           0.443          0.095       0.833  0.484         0.024           0.028
+                pixels_16  1.369     0.294           0.390          0.097       0.688  0.394         0.016           0.013
+                patch_bag  0.461    -0.000          -0.000          0.000      -0.001 -0.000        -0.000          -0.000
+      siglip_random_s0_L0  0.455    -0.000          -0.000          0.000      -0.001 -0.000        -0.000          -0.001
+     siglip_random_s0_L13  0.585    -0.010          -0.008          0.002      -0.005  0.006        -0.012          -0.006
+     siglip_random_s0_L27  0.619    -0.008          -0.006          0.002      -0.006  0.002        -0.009          -0.009
+      siglip_random_s1_L0  0.454    -0.000          -0.000          0.000      -0.000 -0.000        -0.000           0.000
+     siglip_random_s1_L13  0.581     0.009           0.007         -0.002       0.005 -0.004         0.010           0.007
+     siglip_random_s1_L27  0.603     0.013           0.009         -0.004       0.007 -0.006         0.014           0.009
+      siglip_random_s2_L0  0.455    -0.000          -0.000          0.000      -0.001 -0.000        -0.000          -0.001
+     siglip_random_s2_L13  0.634    -0.004          -0.003          0.002      -0.004  0.001        -0.005          -0.001
+     siglip_random_s2_L27  0.676    -0.006          -0.003          0.003      -0.002  0.005        -0.008          -0.001
+        siglip_trained_L0  0.454    -0.001          -0.000          0.000      -0.001 -0.000        -0.001          -0.001
+       siglip_trained_L13  0.660     0.043           0.043         -0.001       0.026 -0.017         0.019           0.001
+       siglip_trained_L27  6.925     0.337           0.360          0.023       0.357  0.021         0.176           0.025
+
+== As a fraction of the upright face-object gap
+                 features   gap  frac_face_gray  frac_face_mooney  frac_fie_gray  frac_fie_mooney  frac_fie_gray_scr  frac_fie_mooney_scr
+PaliGemma stage 0 (paper) 2.630           0.165             0.137          0.180            0.132              0.059                0.008
+                   pixels 1.124           0.394             0.895          0.310            0.741              0.021                0.025
+                pixels_16 1.080           0.361             0.803          0.272            0.637              0.015                0.012
+                patch_bag 0.335          -0.001            -0.002         -0.001           -0.002             -0.001               -0.001
+      siglip_random_s0_L0 0.315          -0.001            -0.002         -0.001           -0.002             -0.001               -0.004
+     siglip_random_s0_L13 0.619          -0.013            -0.006         -0.017           -0.007             -0.019               -0.009
+     siglip_random_s0_L27 0.651          -0.009            -0.006         -0.013           -0.009             -0.014               -0.015
+      siglip_random_s1_L0 0.314          -0.000            -0.000         -0.000           -0.001             -0.000                0.001
+     siglip_random_s1_L13 0.600           0.012             0.006          0.016            0.009              0.017                0.011
+     siglip_random_s1_L27 0.620           0.014             0.006          0.021            0.011              0.022                0.015
+      siglip_random_s2_L0 0.314          -0.001            -0.001         -0.001           -0.002             -0.001               -0.003
+     siglip_random_s2_L13 0.659          -0.004            -0.003         -0.007           -0.006             -0.008               -0.002
+     siglip_random_s2_L27 0.700          -0.005            -0.001         -0.009           -0.002             -0.011               -0.002
+        siglip_trained_L0 0.314          -0.001            -0.002         -0.002           -0.004             -0.002               -0.004
+       siglip_trained_L13 0.455           0.094             0.060          0.096            0.057              0.043                0.001
+       siglip_trained_L27 2.817           0.128             0.139          0.119            0.127              0.063                0.009
+
+== 95% source-bootstrap intervals for the gap fractions (axis fixed)
+                 features frac_face_gray_ci frac_face_mooney_ci frac_fie_gray_ci frac_fie_mooney_ci
+PaliGemma stage 0 (paper)               NaN                 NaN              NaN                NaN
+                   pixels    [0.342, 0.455]      [0.783, 1.022]   [0.242, 0.387]     [0.598, 0.907]
+                pixels_16    [0.309, 0.423]      [0.694, 0.929]   [0.203, 0.350]     [0.494, 0.806]
+                patch_bag  [-0.001, -0.000]    [-0.003, -0.001] [-0.002, -0.000]   [-0.004, -0.001]
+      siglip_random_s0_L0  [-0.001, -0.000]    [-0.003, -0.000] [-0.002, -0.000]    [-0.005, 0.000]
+     siglip_random_s0_L13  [-0.025, -0.005]    [-0.010, -0.002] [-0.031, -0.005]   [-0.014, -0.002]
+     siglip_random_s0_L27  [-0.020, -0.001]    [-0.012, -0.002] [-0.026, -0.001]   [-0.017, -0.003]
+      siglip_random_s1_L0   [-0.001, 0.000]     [-0.001, 0.000]  [-0.001, 0.000]    [-0.002, 0.000]
+     siglip_random_s1_L13    [0.003, 0.023]      [0.002, 0.011]   [0.003, 0.032]     [0.004, 0.016]
+     siglip_random_s1_L27    [0.001, 0.029]      [0.001, 0.012]   [0.003, 0.042]     [0.003, 0.020]
+      siglip_random_s2_L0  [-0.001, -0.000]    [-0.002, -0.000] [-0.002, -0.001]   [-0.004, -0.001]
+     siglip_random_s2_L13   [-0.013, 0.003]     [-0.007, 0.000]  [-0.019, 0.004]   [-0.012, -0.001]
+     siglip_random_s2_L27   [-0.016, 0.005]     [-0.006, 0.003]  [-0.026, 0.006]    [-0.008, 0.004]
+        siglip_trained_L0  [-0.002, -0.000]    [-0.003, -0.000] [-0.004, -0.001]   [-0.007, -0.002]
+       siglip_trained_L13    [0.074, 0.124]      [0.047, 0.080]   [0.075, 0.126]     [0.045, 0.076]
+       siglip_trained_L27    [0.117, 0.138]      [0.129, 0.149]   [0.107, 0.132]     [0.114, 0.139]
+
+== Scrambling attenuation: (intact - scrambled) inversion cost, faces vs objects
+                 features  scr_attenuation_gray  scr_attenuation_gray_p  scr_attenuation_mooney  scr_attenuation_mooney_p
+PaliGemma stage 0 (paper)                   NaN                     NaN                     NaN                       NaN
+                   pixels                 0.325                   0.000                   0.804                     0.000
+                pixels_16                 0.277                   0.000                   0.675                     0.000
+                patch_bag                 0.000                   0.003                  -0.000                     0.351
+      siglip_random_s0_L0                 0.000                   0.073                   0.001                     0.060
+     siglip_random_s0_L13                 0.001                   0.126                   0.001                     0.558
+     siglip_random_s0_L27                 0.001                   0.323                   0.003                     0.212
+      siglip_random_s1_L0                -0.000                   0.042                  -0.000                     0.072
+     siglip_random_s1_L13                -0.001                   0.266                  -0.001                     0.603
+     siglip_random_s1_L27                -0.001                   0.221                  -0.003                     0.326
+      siglip_random_s2_L0                -0.000                   0.108                   0.000                     0.302
+     siglip_random_s2_L13                 0.001                   0.525                  -0.002                     0.223
+     siglip_random_s2_L27                 0.001                   0.349                  -0.000                     0.980
+        siglip_trained_L0                -0.000                   0.016                   0.000                     0.186
+       siglip_trained_L13                 0.024                   0.000                   0.025                     0.000
+       siglip_trained_L27                 0.160                   0.000                   0.332                     0.000
+
+== p-values (per-image contrasts, Welch across categories, unadjusted)
+                 features  fie_gray_p  fie_mooney_p  amp_p  fie_gray_scr_p  fie_mooney_scr_p
+PaliGemma stage 0 (paper)         NaN           NaN    NaN             NaN               NaN
+                   pixels       0.000         0.000  0.000           0.461             0.686
+                pixels_16       0.000         0.000  0.000           0.608             0.846
+                patch_bag       0.003         0.002  0.079           0.003             0.072
+      siglip_random_s0_L0       0.015         0.070  0.413           0.014             0.000
+     siglip_random_s0_L13       0.004         0.005  0.088           0.001             0.001
+     siglip_random_s0_L27       0.028         0.004  0.578           0.013             0.000
+      siglip_random_s1_L0       0.154         0.213  0.548           0.181             0.268
+     siglip_random_s1_L13       0.020         0.002  0.291           0.009             0.000
+     siglip_random_s1_L27       0.025         0.008  0.233           0.014             0.001
+      siglip_random_s2_L0       0.000         0.004  0.223           0.000             0.000
+     siglip_random_s2_L13       0.224         0.015  0.847           0.164             0.401
+     siglip_random_s2_L27       0.236         0.464  0.365           0.164             0.533
+        siglip_trained_L0       0.000         0.000  0.054           0.000             0.000
+       siglip_trained_L13       0.000         0.000  0.000           0.000             0.160
+       siglip_trained_L27       0.000         0.000  0.387           0.000             0.030

@@ -1,0 +1,94 @@
+==== paligemma
+
+accuracy by prompt
+group                            F      M      O
+prompt          condition                       
+face_present    mooney_rot   0.765  0.850  0.835
+                mooney_up    0.832  0.898  0.872
+                noise90_rot  0.792    NaN  0.880
+                noise90_up   0.928    NaN  0.905
+faceobj         mooney_rot   0.728  0.908  0.880
+                mooney_up    0.848  0.920  0.890
+                noise90_rot  0.648    NaN  0.945
+                noise90_up   0.898    NaN  0.948
+oneword_faceobj mooney_rot   0.592  0.940  0.948
+                mooney_up    0.780  0.960  0.945
+                noise90_rot  0.550    NaN  0.968
+                noise90_up   0.845    NaN  0.975
+show_faceobj    mooney_rot   0.860  0.792  0.758
+                mooney_up    0.908  0.850  0.818
+                noise90_rot  0.832    NaN  0.750
+                noise90_up   0.958    NaN  0.785
+
+answer mass by prompt
+prompt
+face_present       0.914
+faceobj            0.666
+oneword_faceobj    0.851
+show_faceobj       0.741
+
+Holm family T3a: T3a-1: SUPPORTED (Holm lower 0.385), T3a-2: SUPPORTED (Holm lower 0.057)
+
+Holm family T3b: T3b-1: SUPPORTED (Holm lower 0.153), T3b-2: SUPPORTED (Holm lower 0.150)
+
+Holm family T3c: T3c face_present L noise90: SUPPORTED (Holm lower 1.182), T3c face_present raw C_F - C_M: SUPPORTED (Holm lower 0.511), T3c oneword_faceobj L noise90: SUPPORTED (Holm lower 2.474), T3c oneword_faceobj raw C_F - C_M: SUPPORTED (Holm lower 1.145), T3c show_faceobj L noise90: SUPPORTED (Holm lower 3.471), T3c show_faceobj raw C_F - C_M: SUPPORTED (Holm lower 1.283)
+
+    model                                                    statistic          estimate  ci_low  ci_high  tail equivalent     branch
+paligemma                                     T3a face thatcher AUC up          0.942794   0.929    0.956 0.000        NaN        NaN
+paligemma                             T3a face thatcher logodds sep up          2.472953   2.344    2.599 0.000        NaN        NaN
+paligemma                                    T3a face thatcher AUC inv           0.53525   0.516    0.554 0.000        NaN        NaN
+paligemma                            T3a face thatcher logodds sep inv          0.057223   0.032    0.082 0.000        NaN        NaN
+paligemma                       T3a face thatcher inversion cost (AUC)          0.407544   0.385    0.430 0.000        NaN        NaN
+paligemma                                         T3a face blur AUC up          0.963337   0.952    0.973 0.000        NaN        NaN
+paligemma                                 T3a face blur logodds sep up          2.721627   2.592    2.851 0.000        NaN        NaN
+paligemma                                        T3a face blur AUC inv           0.64085   0.616    0.667 0.000        NaN        NaN
+paligemma                                T3a face blur logodds sep inv          0.205464   0.167    0.246 0.000        NaN        NaN
+paligemma                           T3a face blur inversion cost (AUC)          0.322487   0.296    0.349 0.000        NaN        NaN
+paligemma                           T3a face thatcher cost - blur cost          0.085056   0.052    0.119 0.000        NaN        NaN
+paligemma                                   T3a object thatcher AUC up          0.721775   0.691    0.755 0.000        NaN        NaN
+paligemma                           T3a object thatcher logodds sep up          0.871496   0.737    1.012 0.000        NaN        NaN
+paligemma                                  T3a object thatcher AUC inv          0.698375   0.669    0.731 0.000        NaN        NaN
+paligemma                          T3a object thatcher logodds sep inv          0.756965   0.647    0.872 0.000        NaN        NaN
+paligemma                     T3a object thatcher inversion cost (AUC)            0.0234  -0.007    0.054 0.063        NaN        NaN
+paligemma                                              T3b face AUC up          0.936332   0.921    0.950 0.000        NaN        NaN
+paligemma                                      T3b face logodds sep up          1.942883   1.822    2.061 0.000        NaN        NaN
+paligemma                                             T3b face AUC inv          0.754436   0.725    0.784 0.000        NaN        NaN
+paligemma                                     T3b face logodds sep inv          0.404796   0.351    0.458 0.000        NaN        NaN
+paligemma                                T3b face inversion cost (AUC)          0.181896   0.153    0.211 0.000        NaN        NaN
+paligemma    T3b face layout check AUC up/inv/canvas (first 200 pairs) 0.920/0.757/0.706     NaN      NaN   NaN        NaN        NaN
+paligemma                                               T3b car AUC up          0.937304   0.922    0.952 0.000        NaN        NaN
+paligemma                                       T3b car logodds sep up          2.296546   2.168    2.425 0.000        NaN        NaN
+paligemma                                              T3b car AUC inv          0.592664   0.557    0.628 0.000        NaN        NaN
+paligemma                                      T3b car logodds sep inv           0.13356   0.090    0.178 0.000        NaN        NaN
+paligemma                                 T3b car inversion cost (AUC)           0.34464   0.309    0.380 0.000        NaN        NaN
+paligemma     T3b car layout check AUC up/inv/canvas (first 200 pairs) 0.961/0.619/0.585     NaN      NaN   NaN        NaN        NaN
+paligemma                                           T3b texture AUC up          0.860258   0.836    0.883 0.000        NaN        NaN
+paligemma                                   T3b texture logodds sep up          1.207599   1.110    1.307 0.000        NaN        NaN
+paligemma                                          T3b texture AUC inv          0.855659   0.831    0.880 0.000        NaN        NaN
+paligemma                                  T3b texture logodds sep inv          1.168903   1.071    1.269 0.000        NaN        NaN
+paligemma                             T3b texture inversion cost (AUC)          0.004599  -0.011    0.020 0.288        NaN        NaN
+paligemma T3b texture layout check AUC up/inv/canvas (first 200 pairs) 0.870/0.866/0.864     NaN      NaN   NaN        NaN        NaN
+paligemma                                 T3b face cost - texture cost          0.177297   0.144    0.211 0.000        NaN        NaN
+paligemma                                   T3b-3 face cost - car cost         -0.162744  -0.208   -0.116 1.000      False car > face
+paligemma                                  T3b car cost - texture cost          0.340041   0.301    0.378 0.000        NaN        NaN
+paligemma                                   T3c face_present L noise90          1.373591   1.216    1.533 0.000        NaN        NaN
+paligemma                                 T3c face_present FIE noise90          1.046099   0.889    1.202 0.000        NaN        NaN
+paligemma                        T3c face_present raw Mooney C_F - C_M          0.715895   0.542    0.893 0.000        NaN        NaN
+paligemma                                        T3c faceobj L noise90           1.68014   1.518    1.849 0.000        NaN        NaN
+paligemma                                      T3c faceobj FIE noise90          1.365831   1.200    1.531 0.000        NaN        NaN
+paligemma                             T3c faceobj raw Mooney C_F - C_M          0.729384   0.565    0.894 0.000        NaN        NaN
+paligemma                                T3c oneword_faceobj L noise90           2.76749   2.505    3.027 0.000        NaN        NaN
+paligemma                              T3c oneword_faceobj FIE noise90          2.354471   2.099    2.613 0.000        NaN        NaN
+paligemma                     T3c oneword_faceobj raw Mooney C_F - C_M          1.460589   1.171    1.747 0.000        NaN        NaN
+paligemma                                   T3c show_faceobj L noise90          3.798447   3.471    4.121 0.000        NaN        NaN
+paligemma                                 T3c show_faceobj FIE noise90          3.298665   2.965    3.626 0.000        NaN        NaN
+paligemma                        T3c show_faceobj raw Mooney C_F - C_M            1.5367   1.230    1.837 0.000        NaN        NaN
+
+pixel check
+                        statistic  estimate
+    pixel correlation AUC car inv     0.508
+     pixel correlation AUC car up     0.508
+   pixel correlation AUC face inv     0.690
+    pixel correlation AUC face up     0.690
+pixel correlation AUC texture inv     0.509
+ pixel correlation AUC texture up     0.509

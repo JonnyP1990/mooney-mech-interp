@@ -1,0 +1,9 @@
+model,statistic,estimate,ci_low,ci_high
+paligemma,Thatcher cost face - object (AUC),0.38414375,0.34759015625000006,0.42269671875000003
+qwen,Thatcher cost face - object (AUC),0.269675,0.22823890625000007,0.30923187499999993
+qwen,clipped share gray_rot,0.0,,
+qwen,clipped share gray_up,0.0006849315068493151,,
+qwen,clipped share mooney_rot,0.0,,
+qwen,clipped share mooney_up,0.0,,
+qwen,clipped share noise90_rot,0.0,,
+qwen,clipped share noise90_up,0.0,,

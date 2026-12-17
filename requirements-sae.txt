@@ -1,0 +1,3 @@
+# Optional SAE training/analysis dependencies (Python 3.10+ and Git required).
+-r requirements.txt
+dictionary-learning @ git+https://github.com/saprmarks/dictionary_learning.git@60ec6bf5264944d64a4ca271f45a29ebfb9d4946

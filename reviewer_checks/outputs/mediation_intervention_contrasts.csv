@@ -1,0 +1,25 @@
+stage,image_type,contrast,difference,ci_low,ci_high
+0,gray,"token-wise, content-matched minus token-wise, same position",0.13500149445369777,0.08391847753734655,0.19688537020882246
+0,gray,"token-wise, content-matched minus uniform shift",0.11949675535843243,0.07889563628463023,0.17147710055778534
+0,mooney,"token-wise, content-matched minus token-wise, same position",0.026826232059309674,-0.00043257989184488076,0.05616129513006347
+0,mooney,"token-wise, content-matched minus uniform shift",0.033964370134697414,0.005792190518689973,0.06134921142059063
+3,gray,"token-wise, content-matched minus token-wise, same position",0.30843413343658765,0.22077996505806263,0.4205666534117537
+3,gray,"token-wise, content-matched minus uniform shift",0.14697988944403167,0.08832389864147144,0.2163165141329827
+3,mooney,"token-wise, content-matched minus token-wise, same position",0.05864439038266797,0.0199079433160184,0.10328206509935241
+3,mooney,"token-wise, content-matched minus uniform shift",0.17781076995791734,0.1335343642028469,0.2310334174656525
+5,gray,"token-wise, content-matched minus token-wise, same position",0.2081600199774201,0.14696542706243607,0.2829993487069231
+5,gray,"token-wise, content-matched minus uniform shift",0.11562579257111455,0.07699703811165287,0.1616310088460022
+5,mooney,"token-wise, content-matched minus token-wise, same position",0.04206359851386357,0.017784850532937598,0.06800317348010447
+5,mooney,"token-wise, content-matched minus uniform shift",0.07234057968721419,0.04984481867537868,0.0966998250265838
+7,gray,"token-wise, content-matched minus token-wise, same position",0.3290254975322094,0.2476991217728993,0.43393697166947043
+7,gray,"token-wise, content-matched minus uniform shift",-0.05533548567862336,-0.11305664181825523,-0.0044257459931762895
+7,mooney,"token-wise, content-matched minus token-wise, same position",0.07632884545550542,0.03989634792044166,0.11734899201426044
+7,mooney,"token-wise, content-matched minus uniform shift",0.05042181203538382,0.016753723501109628,0.08163735290276591
+9,gray,"token-wise, content-matched minus token-wise, same position",0.05147466831666591,0.020969643686798222,0.08595340981524666
+9,gray,"token-wise, content-matched minus uniform shift",-0.09549431487714691,-0.1363332324733564,-0.06300614563853764
+9,mooney,"token-wise, content-matched minus token-wise, same position",0.0357052968451609,0.017283408110134586,0.05655532161389725
+9,mooney,"token-wise, content-matched minus uniform shift",0.05851879909426119,0.04122430978319782,0.07667319983766532
+13,gray,"token-wise, content-matched minus token-wise, same position",0.022209867830645626,0.013736085552492946,0.03241433930614585
+13,gray,"token-wise, content-matched minus uniform shift",-0.018678889460324984,-0.027493706589982618,-0.011588070919791521
+13,mooney,"token-wise, content-matched minus token-wise, same position",0.00025207290284360955,-0.004729648835685587,0.005406248786755804
+13,mooney,"token-wise, content-matched minus uniform shift",-0.008563227197149999,-0.015457881239209447,-0.0025087500070309745

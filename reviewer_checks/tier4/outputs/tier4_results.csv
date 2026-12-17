@@ -1,0 +1,32 @@
+model,statistic,estimate,ci_low,ci_high,equiv_0p05,tail
+synthetic,AUC afc_thatcher_up,0.9998875,0.9996062499999999,1.0,False,0.0
+synthetic,AUC afc_blur_up,0.9998875,0.99961484375,1.0,False,0.0
+synthetic,AUC afc_object_up,0.99995,0.99975,1.0,False,0.0
+synthetic,AUC single_thatcher_up,0.95735,0.9451039062500001,0.9686215625,False,0.0
+synthetic,AUC single_blur_up,0.96220625,0.9526192187500001,0.9733909374999998,False,0.0
+synthetic,AUC afc_thatcher_inv,0.8780687500000001,0.8559901562500001,0.8981917187499999,False,0.0
+synthetic,AUC afc_blur_inv,0.9807750000000001,0.9735295312500001,0.98703,False,0.0
+synthetic,AUC afc_object_inv,0.9996499999999999,0.99894875,1.0,False,0.0
+synthetic,AUC single_thatcher_inv,0.59948125,0.5590046875,0.6432053124999999,False,0.0
+synthetic,AUC single_blur_inv,0.8481875000000001,0.8227901562500001,0.8775198437499999,False,0.0
+synthetic,cost afc_thatcher,0.12181874999999998,0.10176968750000011,0.14394156249999987,False,0.0
+synthetic,cost afc_blur,0.019112499999999977,0.01278859375000006,0.02636343749999991,True,0.0
+synthetic,cost afc_object,0.000300000000000078,-0.0001131250000000694,0.0009631249999999225,True,0.12666666666666668
+synthetic,cost single_thatcher,0.35786875000000007,0.31698484375,0.39493515625000003,False,0.0
+synthetic,cost single_blur,0.11401874999999995,0.08529437499999999,0.14025812500000004,False,0.0
+synthetic,H1 afc thatcher cost,0.12181874999999998,0.10176968750000011,0.14394156249999987,False,0.0
+synthetic,H2 afc thatcher - blur cost,0.10270625,0.077259375,0.12397484375000006,False,0.0
+synthetic,H3 afc face thatcher - object cost,0.1215187499999999,0.1015540625,0.14379078124999994,False,0.0
+synthetic,H4 single thatcher - blur cost,0.24385000000000012,0.20664406250000017,0.2769146874999998,False,0.0
+synthetic,match afc thatcher - blur (up),0.0,-0.0003229687499998607,0.0002970312500000265,True,0.4666666666666667
+synthetic,match afc thatcher - object (up),-6.249999999996536e-05,-0.0003749999999999087,0.00019999999999997797,True,0.7233333333333334
+synthetic,match single thatcher - blur (up),-0.004856250000000006,-0.019001406249999984,0.005390624999999996,True,0.7966666666666666
+synthetic,mean P(yes) normal face up,0.522124638579133,,,,
+synthetic,mean P(left) afc faces up,0.5005861138165053,,,,
+synthetic,paired afc accuracy thatcher up,1.0,,,,
+synthetic,paired afc accuracy blur up,1.0,,,,
+synthetic,mean P(yes) normal face inv,0.5136461353595315,,,,
+synthetic,mean P(left) afc faces inv,0.5008771178450522,,,,
+synthetic,paired afc accuracy thatcher inv,0.875,,,,
+synthetic,paired afc accuracy blur inv,0.9925,,,,
+synthetic,answer mass median,1.0,,,,

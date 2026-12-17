@@ -1,0 +1,42 @@
+\begin{table*}[htbp]
+\centering
+\caption{Steering faces towards objects at layer 7: steering required, starting position and sensitivity.}
+\label{tab:steering_shift}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& Starting position & Steering required & Unsteered response & Sensitivity: change in  \\
+& on face--object axis & to change response & log-odds $P(\mathrm{face})$  & log-odds, $0$ to $-0.5\times$ \\
+\midrule
+Greyscale, upright & $0.999\;[0.958,\,1.040]$ & $1.60\;[1.54,\,1.67]$ & $3.44\;[3.18,\,3.70]$ & $0.24\;[0.19,\,0.30]$ \\
+Greyscale, inverted & $0.925\;[0.887,\,0.963]$ & $1.19\;[1.14,\,1.25]$ & $2.80\;[2.59,\,3.01]$ & $0.78\;[0.74,\,0.83]$ \\
+Mooney, upright & $0.832\;[0.813,\,0.851]$ & $1.35\;[1.26,\,1.45]$ & $2.90\;[2.65,\,3.15]$ & $0.77\;[0.71,\,0.83]$ \\
+Mooney, inverted & $0.736\;[0.710,\,0.763]$ & $0.84\;[0.71,\,0.98]$ & $1.61\;[1.30,\,1.92]$ & $0.89\;[0.81,\,0.96]$ \\
+\addlinespace
+\multicolumn{5}{@{}l}{\textit{Differences between conditions}} \\
+Greyscale, upright $-$ inverted & $0.068\;[0.056,\,0.081]$ & $0.41\;[0.34,\,0.48]$ & $0.64\;[0.38,\,0.90]$ & $-0.54\;[-0.61,\,-0.47]$ \\
+Mooney, upright $-$ inverted & $0.096\;[0.069,\,0.123]$ & $0.54\;[0.41,\,0.68]$ & $1.29\;[0.97,\,1.61]$ & $-0.11\;[-0.21,\,-0.02]$ \\
+Mooney $-$ greyscale, upright & $-0.167\;[-0.210,\,-0.124]$ & $-0.27\;[-0.38,\,-0.16]$ & $-0.54\;[-0.84,\,-0.24]$ & $0.53\;[0.45,\,0.61]$ \\
+Mooney $-$ greyscale, inverted & $-0.180\;[-0.225,\,-0.136]$ & $-0.35\;[-0.48,\,-0.21]$ & $-1.19\;[-1.54,\,-0.85]$ & $0.10\;[0.01,\,0.19]$ \\
+U $-$ I, M $-$ G & $0.028\;[0.000,\,0.056]$ & $0.11\;[-0.04,\,0.26]$ & $0.65\;[0.26,\,1.04]$ & $0.43\;[0.31,\,0.55]$ \\
+\bottomrule
+\end{tabular}
+\endgroup
+\par\vspace{0.4em}
+\begin{minipage}{\linewidth}
+\footnotesize\raggedright
+\textit{Note.} Means [unadjusted 95\% CI] across the 50 face images in
+Table~\ref{tab:steering_dose_response}. Starting position is the axis position of the unsteered
+image tokens at layer 7. Steering required to change response is the steering towards objects
+at which $P(\mathrm{face})$ first fell to 0.5, interpolated linearly between tested magnitudes. Both
+are in units of the face--object gap, so if the response depended only on axis position, differences
+in the two would be equal. Sensitivity is the reduction in the log-odds of $P(\mathrm{face})$ from
+no steering to $-0.5\times$. Differences are computed within image; U $-$ I, M $-$ G is the
+Mooney minus greyscale difference in the upright minus inverted contrast, i.e.\ the amplification of
+the inversion effect for Mooney faces. Four upright greyscale faces did
+not reach 0.5 within the tested range; they are excluded from the steering required for that
+condition and from the differences involving it in the first two columns.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,10 @@
+2026-12-03T15:01:27Z
+95f7b135066a0bfee61b64fbf8ab2fc5b878f8f20c1ca311bbac3a0c665bbfbb  docs/superpowers/specs/2026-12-03-symmetric-task-design.md
+e503a2102397eaff7b98c3d0d098f81e2eb51ff9a8675aed667cea22cef609d0  followups/symmetric_task/config.py
+cd17b0a2b5bd25781bdaf5c433bd4af23d589263245269aa56300550d5c128a5  followups/symmetric_task/measures.py
+9219349773a76f5da283faff6de40b7802ff1f528acbe6a4947118d50bcbb1d8  followups/symmetric_task/outputs/manifest.csv
+NOTE: Before freezing, a pipeline/resume test scored 4,760 rows (deleted before the main run); summary means from 900 of them were seen by the analyst (Mooney cars often answered "face" in face-car). No design element was changed after that.
+ADDENDUM 2026-12-03T15:30:00Z (written after the main run and analysis; not part of the freeze):
+770d7bb455dc72b766d123f51164135b2a2837488de7626b80a9a799e722b8c1  followups/symmetric_task/analyse.py  mtime 2026-12-03T14:58:18Z
+abf7589887e1848e56b8c20f2f9139890b95ca452d026ed7bf020e40201b1b5e  followups/symmetric_task/run_symmetric.py  mtime 2026-12-03T14:51:12Z
+fc251740cdb77e52c4ac33e621a70868cffd542551d12d7ba82e572b8f7cca18  followups/symmetric_task/outputs/runs.csv  mtime 2026-12-03T14:50:27Z

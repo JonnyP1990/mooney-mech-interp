@@ -1,0 +1,72 @@
+{
+  "width_cm": 17.8,
+  "main_height_cm": 14.4,
+  "png_dpi": 600,
+  "primary_metric": "main C/D: face inversion cost and its paired Mooney-minus-greyscale difference; companion: FIE = C_F - C_O",
+  "stages": 19,
+  "confidence_intervals": "pointwise 95%, unadjusted",
+  "significance": "main panel D and companion panel B: two-sided p < .05/19",
+  "face_cost_amplification_stages": [
+    4,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "face_cost_attenuation_stages": [
+    0,
+    1,
+    5,
+    11,
+    12
+  ],
+  "fie_amplification_stages": [
+    4,
+    6,
+    7,
+    15,
+    16
+  ],
+  "fie_attenuation_stages": [
+    0,
+    11,
+    12
+  ],
+  "scrambled_fie_significant_stages": {
+    "Greyscale": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16
+    ],
+    "Mooney": [
+      18
+    ]
+  },
+  "matplotlib": "3.9.3",
+  "sources": {
+    "contrasts.csv": "2c294404199b8e37b9d32b8ce75448a4cc7c9041782447b968fd8d6eb6a278c4",
+    "category_costs.csv": "f78b5bc5f9ae91321e106cbbd47e9c97400e7cec3473cdd8e4e4e8b584401749",
+    "category_cost_amplification.csv": "02100c48f1377bc94c31249235f37ee84aa93651a69d1bb18f0c0a722b880b8c",
+    "scrambled_contrasts.csv": "4c8bac90afdbb5e6bef26f97eb87938bbb50eeb24a8ffb466560fa822675142e",
+    "scrambled_category_costs.csv": "b89f0f5aeae14e679b74c3fb19883078e836d27c929f7b4fce5da7884704754d",
+    "provenance.json": "2ed9d814abcdb00644f66aa495b98b22cc003981f73b0854ed6c7edc5c2d20b5"
+  },
+  "script_sha256": "03854e36c90847b626ebc5c5cdec5bde5e390ba8478e170d1409e109cc299788"
+}

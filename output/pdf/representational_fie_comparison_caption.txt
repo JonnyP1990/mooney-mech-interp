@@ -1,0 +1,8 @@
+The companion figure shows the representational FIE (A) and its Mooney
+amplification (B). With face cost C_F = face upright - face inverted and object
+cost C_O = object inverted - object upright on the face axis, the FIE is
+C_F - C_O. Amplification is the Mooney FIE minus the greyscale FIE, tested with
+two-sided Welch tests on within-source-image differences. Filled markers in B
+survive Bonferroni correction across 19 stages. Shading denotes pointwise
+unadjusted 95% Welch confidence intervals. All other sampling, pairing and
+scaling conventions match the main figure.

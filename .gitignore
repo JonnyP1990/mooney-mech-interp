@@ -1,0 +1,43 @@
+.venv/
+/.claude/
+/.superpowers/
+/test_mooney/
+/output/*_qwen.html
+/output/*_qwen.png
+/output/sample_image.jpg
+/output/pdf/*_draft.*
+/experiment_results/attention_explorer.html
+/paper/
+/tmp/
+*.pyc
+# Publish analysis plans and keep working drafts local.
+/docs/*
+!/docs/analysis-plans/
+/.idea
+__pycache__
+Claude.md
+nul
+/mooney_stimuli
+*.npz
+# secrets
+.env
+*.env
+
+# reviewer_checks: regenerable stimuli, feature caches, run logs
+reviewer_checks/stimuli/
+reviewer_checks/cache/
+reviewer_checks/runs/*.log
+reviewer_checks/feature_baselines.log
+reviewer_checks/tier2/pilot/
+reviewer_checks/tier2/stimuli/
+reviewer_checks/tier2/runs/*.log
+reviewer_checks/tier3/stimuli/
+reviewer_checks/tier3/runs/*.log
+reviewer_checks/tier3/data/
+reviewer_checks/tier4/stimuli/
+reviewer_checks/tier4/runs/*.log
+
+ARXIV_CHECKLIST.md
+mooney_review.html
+mooney_review.pdf
+

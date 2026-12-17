@@ -1,0 +1,33 @@
+EXPLORATORY. Bias-free per-category inversion losses (log-odds). 95% bootstrap CIs (2,000).
+
+=== mooney ===
+  l_face, estimate 1 (car/house pairs):     0.69 [ 0.40,  0.98]
+  l_face, estimate 2 (chair/TV pairs):      0.91 [ 0.68,  1.14]
+  difference (additivity check):           -0.22 [-0.51,  0.06], p = 0.1220
+  l_face, pooled:                           0.80 [ 0.58,  1.01]
+  l_car                                    1.65 [ 1.14,  2.17]
+  l_house                                  0.67 [ 0.39,  0.99]
+  l_chair                                  0.81 [ 0.55,  1.06]
+  l_tv                                     0.08 [-0.20,  0.33]
+  mean object loss:                         0.80 [ 0.64,  0.97]
+  bias-free FIE (l_face - mean objects):   -0.00 [-0.32,  0.30], p = 0.9720
+  inversion bias b, face-car   (> 0 = towards car):    0.02 [-0.13,  0.19]
+  inversion bias b, face-house (> 0 = towards house):    0.02 [-0.12,  0.17]
+  inversion bias b, face-chair (> 0 = towards chair):    0.53 [ 0.38,  0.69]
+  inversion bias b, face-tv    (> 0 = towards tv):   -0.34 [-0.50, -0.18]
+
+=== gray ===
+  l_face, estimate 1 (car/house pairs):     0.05 [-0.18,  0.30]
+  l_face, estimate 2 (chair/TV pairs):      1.11 [ 0.90,  1.34]
+  difference (additivity check):           -1.06 [-1.36, -0.75], p = 0.0005
+  l_face, pooled:                           0.58 [ 0.40,  0.76]
+  l_car                                   -0.78 [-1.01, -0.55]
+  l_house                                  0.38 [ 0.09,  0.69]
+  l_chair                                  1.83 [ 1.53,  2.16]
+  l_tv                                     1.53 [ 1.23,  1.86]
+  mean object loss:                         0.74 [ 0.57,  0.92]
+  bias-free FIE (l_face - mean objects):   -0.16 [-0.47,  0.15], p = 0.2970
+  inversion bias b, face-car   (> 0 = towards car):   -0.28 [-0.44, -0.11]
+  inversion bias b, face-house (> 0 = towards house):   -0.04 [-0.20,  0.13]
+  inversion bias b, face-chair (> 0 = towards chair):    0.83 [ 0.65,  1.01]
+  inversion bias b, face-tv    (> 0 = towards tv):    0.07 [-0.12,  0.25]

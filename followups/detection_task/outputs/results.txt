@@ -1,0 +1,124 @@
+DETECTION TASK (spec 2026-12-04). Confirmatory: H1 = Mooney hit-cost FIE.
+
+Mean answer mass:
+condition  gray_up  gray_inv  mooney_up  mooney_inv
+task                                               
+car          0.904     0.904      0.906       0.906
+chair        0.905     0.905      0.908       0.908
+face         0.908     0.908      0.909       0.909
+house        0.904     0.903      0.907       0.908
+tv           0.903     0.903      0.904       0.904
+  cells below 0.3: none
+
+Manipulation check (AUROC, upright Mooney, targets vs the other 400 images; pass >= 0.75):
+  face   0.996
+  car    0.805
+  house  0.806
+  chair  0.729  FAIL
+  tv     0.853
+  passing object categories: car, house, tv
+
+AUROC and d' per task (point estimates):
+  mooney face   AUC 0.996 -> 0.961   d' 2.97 -> 2.61   c -1.09 -> -1.02
+  mooney car    AUC 0.805 -> 0.613   d' 1.70 -> 0.74   c 0.85 -> 1.25
+  mooney house  AUC 0.806 -> 0.783   d' 1.14 -> 1.37   c -0.34 -> -0.44
+  mooney chair  AUC 0.729 -> 0.637   d' 0.94 -> 0.36   c 1.70 -> 2.06
+  mooney tv     AUC 0.853 -> 0.801   d' 2.18 -> 1.53   c 1.34 -> 1.35
+  gray   face   AUC 1.000 -> 1.000   d' 4.17 -> 4.22   c -0.49 -> -0.47
+  gray   car    AUC 0.991 -> 0.996   d' 3.78 -> 4.25   c -0.17 -> -0.20
+  gray   house  AUC 0.826 -> 0.835   d' 1.94 -> 1.75   c -1.36 -> -1.18
+  gray   chair  AUC 0.903 -> 0.920   d' 2.06 -> 2.22   c 0.50 -> 0.70
+  gray   tv     AUC 0.999 -> 0.996   d' 4.58 -> 3.99   c -0.29 -> 0.11
+
+=== mooney (log-odds; hit = z_up - z_inv on targets, fa = z_inv - z_up on non-targets) ===
+  face   hit 1.566 [1.396, 1.744]  fa 0.228 [0.113, 0.339]  sep 1.794 [1.586, 2.000]
+  car    hit 1.763 [1.379, 2.132]  fa 0.184 [0.114, 0.256]  sep 1.947 [1.550, 2.323]
+  house  hit 0.235 [0.076, 0.407]  fa 0.068 [0.008, 0.130]  sep 0.303 [0.122, 0.490]
+  chair  hit 0.391 [0.174, 0.615]  fa 0.213 [0.132, 0.296]  sep 0.604 [0.373, 0.837]
+  tv     hit 0.452 [0.230, 0.656]  fa 0.199 [0.125, 0.273]  sep 0.651 [0.425, 0.864]
+  hit-cost FIE (passing objects): 0.749 [0.524, 0.991], 90% CI [0.556, 0.954], p = 0.0005 -> holds
+  separation FIE (passing objects): 0.827 [0.603, 1.071], 90% CI [0.636, 1.035], p = 0.0005 -> holds
+  sensitivity, all four objects: hit FIE 0.855 [0.650, 1.084], separation FIE 0.918 [0.701, 1.137]
+  objects whose hit cost exceeds the face hit cost: car
+
+=== gray (log-odds; hit = z_up - z_inv on targets, fa = z_inv - z_up on non-targets) ===
+  face   hit 1.054 [0.963, 1.148]  fa 0.095 [-0.005, 0.194]  sep 1.150 [1.010, 1.283]
+  car    hit 0.586 [0.409, 0.768]  fa 0.272 [0.179, 0.360]  sep 0.858 [0.657, 1.058]
+  house  hit 0.408 [0.233, 0.587]  fa -0.109 [-0.172, -0.042]  sep 0.298 [0.110, 0.489]
+  chair  hit 1.261 [0.845, 1.687]  fa 0.059 [-0.083, 0.195]  sep 1.319 [0.871, 1.744]
+  tv     hit 1.368 [1.119, 1.651]  fa 0.546 [0.430, 0.666]  sep 1.914 [1.646, 2.216]
+  hit-cost FIE (passing objects): 0.267 [0.112, 0.420], 90% CI [0.138, 0.398], p = 0.0005 -> holds
+  separation FIE (passing objects): 0.126 [-0.068, 0.319], 90% CI [-0.036, 0.289], p = 0.2140 -> inconclusive
+  sensitivity, all four objects: hit FIE 0.149 [-0.021, 0.310], separation FIE 0.052 [-0.155, 0.254]
+  objects whose hit cost exceeds the face hit cost: tv
+
+=== representation (analysis half; fraction of target/non-target separation; hit = up - inv) ===
+  mooney lm13  FIE 0.065 [0.036, 0.092], 90% CI [0.041, 0.088], p = 0.0005 -> holds
+  mooney enc27 FIE 0.026 [-0.002, 0.050], 90% CI [0.003, 0.047], p = 0.0700 -> inconclusive
+  gray   lm13  FIE -0.042 [-0.060, -0.024], 90% CI [-0.058, -0.027], p = 0.0005 -> reversed
+  gray   enc27 FIE -0.099 [-0.125, -0.073], 90% CI [-0.121, -0.078], p = 0.0005 -> reversed
+
+Representational hit cost by site (point estimates, analysis half):
+-- mooney
+task    face    car  house  chair     tv
+site                                    
+lm0    0.088  0.131  0.037  0.032  0.064
+lm1    0.025  0.133  0.026  0.027  0.065
+lm2    0.020  0.134  0.032  0.032  0.068
+lm3   -0.002  0.136  0.047  0.034  0.068
+lm4    0.001  0.137  0.047  0.040  0.071
+lm5    0.003  0.127  0.040  0.056  0.074
+lm6    0.038  0.125  0.038  0.058  0.058
+lm7    0.063  0.124  0.033  0.036  0.053
+lm8    0.081  0.127  0.027  0.033  0.052
+lm9    0.093  0.131  0.031  0.039  0.052
+lm10   0.068  0.124  0.029  0.036  0.049
+lm11   0.079  0.130  0.030  0.038  0.050
+lm12   0.098  0.131  0.033  0.037  0.051
+lm13   0.135  0.137  0.032  0.023  0.041
+lm14   0.182  0.128  0.045  0.010  0.034
+lm15   0.163  0.121  0.048  0.005  0.027
+lm16   0.121  0.108  0.042  0.011  0.029
+lm17   0.139  0.133  0.035 -0.009  0.012
+lm18   0.141  0.127  0.025  0.014  0.028
+enc27  0.098  0.125  0.040  0.028  0.051
+-- gray
+task    face    car  house  chair     tv
+site                                    
+lm0    0.103  0.204  0.193  0.245  0.029
+lm1    0.036  0.286  0.148  0.230  0.113
+lm2    0.019  0.303  0.148  0.206  0.103
+lm3   -0.012  0.353  0.168  0.165  0.086
+lm4   -0.034  0.310  0.172  0.191  0.091
+lm5    0.013  0.386  0.167  0.233  0.104
+lm6   -0.015  0.446  0.129  0.276  0.105
+lm7   -0.002  0.375  0.110  0.248  0.113
+lm8    0.024  0.357  0.063  0.193  0.103
+lm9    0.036  0.268  0.108  0.235  0.116
+lm10   0.025  0.244  0.087  0.177  0.102
+lm11   0.059  0.196  0.086  0.146  0.106
+lm12   0.064  0.236  0.065  0.138  0.101
+lm13   0.064  0.199  0.042  0.093  0.078
+lm14   0.144  0.195  0.074  0.043  0.049
+lm15   0.094  0.182  0.117  0.082  0.055
+lm16   0.080  0.223  0.133  0.123  0.070
+lm17   0.125  0.256  0.144  0.040  0.091
+lm18   0.063  0.201  0.077  0.079  0.053
+enc27  0.054  0.223  0.190  0.199  0.046
+
+Descriptive: mean Mooney inversion cost (log-odds) per category in three tasks, same images.
+(face-object: object cost is 1 - P(face) correct; category-pair: face from passing pairs, object from face-X)
+          detection  face_object  category_pair
+category                                       
+face          1.566        0.784          1.075
+car           1.763        0.459          1.630
+house         0.235        0.205          0.648
+chair         0.391        0.080          0.278
+tv            0.452        0.042          0.422
+
+==============================================================================
+H1 (confirmatory, Mooney hit-cost FIE): holds  (0.749 [0.524, 0.991], p = 0.0005)
+H2 (secondary, Mooney separation FIE): holds  (0.827)
+H3 (secondary, Mooney representational FIE, layer 13): holds  (0.065)
+    SigLIP 27: inconclusive  (0.026)
+Greyscale (descriptive, hit-cost FIE): holds  (0.267)

@@ -1,0 +1,30 @@
+# Core ML / model
+# Note: install PyTorch with the CUDA version matching your driver, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch
+# transformers is pinned: scripts 05 and 08 depend on version-specific internals
+# (Gemma decoder layers return a plain tensor; the language model is reachable at
+# model.language_model.layers[i]; PaliGemma merges image tokens via masked_scatter
+# after embed_tokens, which is why layer-0 steering hooks layers[0] not embed_tokens).
+# Validated against 4.57.6. Re-check these assumptions before bumping.
+transformers==4.57.6
+accelerate
+einops
+
+# Vision / data
+Pillow
+numpy
+pandas
+
+# Analysis
+scipy
+scikit-learn
+tqdm
+
+# Visualisation
+plotly
+matplotlib
+kaleido>=1,<2
+
+# Misc
+requests

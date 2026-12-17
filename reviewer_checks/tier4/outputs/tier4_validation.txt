@@ -1,0 +1,4 @@
+planted effect (thatcher inverted separation 0.8 vs 2.0 elsewhere): Holm p = [0. 0. 0. 0. 0. 0. 0. 0.]
+complete null, separation 0.3 (paired acc ~0.59): familywise rejection 0.038 over 1000 simulated studies
+complete null, separation 1.5 (paired acc ~0.94): familywise rejection 0.045 over 1000 simulated studies
+complete null, separation 3.5 (paired acc ~0.99): familywise rejection 0.026 over 1000 simulated studies

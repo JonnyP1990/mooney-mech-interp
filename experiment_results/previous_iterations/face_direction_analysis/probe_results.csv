@@ -1,0 +1,6 @@
+name,n_features,accuracy,std
+face_proj (all layers),19,0.8399999999999999,0.02469817807045693
+face_dot (all layers),19,0.852,0.018867962264113223
+face_proj + dot,38,0.852,0.00979795897113272
+face_proj (last 6),6,0.805,0.026267851073127374
+single best layer,1,0.774,0.03307567081708245

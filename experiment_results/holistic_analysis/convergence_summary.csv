@@ -1,0 +1,9 @@
+method,condition,fie_cohens_d
+Face projection,Overall,3.1947728749185225
+Face projection,Gray,2.383707385617524
+Face projection,Mooney,2.3183040611523995
+Face projection,Scrambled,1.4674962635628581
+P(correct),Overall,1.016604454059577
+P(correct),Gray,0.47083842939968956
+P(correct),Mooney,0.9410960330523044
+P(correct),Scrambled,0.29589352953012527

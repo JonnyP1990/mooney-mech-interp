@@ -1,0 +1,18 @@
+\textbf{Steering image-token activations along the face direction changes the model's responses.}
+    (A, B) Change in $P(\mathrm{face})$ when the face direction was subtracted from the
+    image-token activations of faces (A) or added to those of objects (B) at each
+    stage, for upright (solid) and inverted (dashed) greyscale and Mooney versions of
+    50 face and 50 object images. The steering magnitude at each
+    stage equalled the difference between the mean projections of calibration faces and
+    objects at that stage. Dotted grey lines show the effect of adding a vector of the same
+    length along a random direction orthogonal to the face direction, averaged over conditions.
+    (C, D) $P(\mathrm{face})$ for faces (C) and objects (D) as a function of steering
+    magnitude at layer 7, in multiples of the same difference, for
+    50 face and 50 object images not used in A and B.
+    Negative values steer towards the object end of the axis and positive values
+    towards the face end. The random direction has no sign and is drawn at both.
+    The dashed horizontal line marks the decision boundary, $P(\mathrm{face})=0.5$.
+    Shading shows pointwise, unadjusted 95\% confidence intervals across images.
+    All stimuli are from the held-out analysis set. Input denotes the image tokens
+    entering the language model.
+    

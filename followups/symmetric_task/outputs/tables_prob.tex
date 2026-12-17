@@ -1,0 +1,55 @@
+\begin{table*}[htbp]
+\centering
+\caption{Behavioural inversion costs on the probability scale (companion to Table~\ref{tab:symmetric_behaviour}).}
+\label{tab:symmetric_behaviour_prob}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Mooney acc.\ (\%)} & \multicolumn{3}{c}{Greyscale} & \multicolumn{3}{c}{Mooney} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-6} \cmidrule(lr){7-9}
+Contrast (A vs B) & A & B & Cost A & Cost B & A $-$ B & Cost A & Cost B & A $-$ B \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Face--object task}} \\
+Face vs car & $100$ & $75$ & $0.037$ & $-0.082$ & $0.119$ & $0.104$ & $0.050$ & $0.055$ \\
+ &  &  & {\scriptsize $[0.028, 0.047]$} & {\scriptsize $[-0.094, -0.071]$} & {\scriptsize $[0.105, 0.135]$} & {\scriptsize $[0.080, 0.131]$} & {\scriptsize $[0.005, 0.092]$} & {\scriptsize $[0.005, 0.107]$} \\
+Face vs house & $100$ & $98$ & $0.037$ & $-0.031$ & $0.068$ & $0.104$ & $0.037$ & $0.068$ \\
+ &  &  & {\scriptsize $[0.028, 0.047]$} & {\scriptsize $[-0.044, -0.019]$} & {\scriptsize $[0.054, 0.084]$} & {\scriptsize $[0.080, 0.131]$} & {\scriptsize $[0.015, 0.060]$} & {\scriptsize $[0.034, 0.103]$} \\
+Face vs chair & $100$ & $83$ & $0.037$ & $0.031$ & $0.006$ & $0.104$ & $0.014$ & $0.091$ \\
+ &  &  & {\scriptsize $[0.028, 0.047]$} & {\scriptsize $[0.019, 0.044]$} & {\scriptsize $[-0.009, 0.022]$} & {\scriptsize $[0.080, 0.131]$} & {\scriptsize $[-0.019, 0.043]$} & {\scriptsize $[0.052, 0.132]$} \\
+Face vs TV & $100$ & $96$ & $0.037$ & $0.016$ & $0.021$ & $0.104$ & $0.010$ & $0.095$ \\
+ &  &  & {\scriptsize $[0.028, 0.047]$} & {\scriptsize $[0.009, 0.024]$} & {\scriptsize $[0.008, 0.033]$} & {\scriptsize $[0.080, 0.131]$} & {\scriptsize $[-0.012, 0.033]$} & {\scriptsize $[0.060, 0.131]$} \\
+Face vs all four & $100$ & $88$ & $0.037$ & $-0.017$ & $0.054$ & $0.104$ & $0.027$ & $0.077$ \\
+ &  &  & {\scriptsize $[0.028, 0.047]$} & {\scriptsize $[-0.022, -0.011]$} & {\scriptsize $[0.043, 0.065]$} & {\scriptsize $[0.080, 0.131]$} & {\scriptsize $[0.012, 0.042]$} & {\scriptsize $[0.048, 0.109]$} \\
+Face vs all four, reversed & $100$ & $88$ & $0.081$ & $-0.010$ & $0.091$ & $0.117$ & $0.028$ & $0.089$ \\
+ &  &  & {\scriptsize $[0.069, 0.092]$} & {\scriptsize $[-0.016, -0.005]$} & {\scriptsize $[0.078, 0.104]$} & {\scriptsize $[0.093, 0.140]$} & {\scriptsize $[0.015, 0.041]$} & {\scriptsize $[0.063, 0.116]$} \\
+Face vs all four, both orders & $100$ & $88$ & $0.059$ & $-0.014$ & $0.072$ & $0.111$ & $0.028$ & $0.083$ \\
+ &  &  & {\scriptsize $[0.049, 0.069]$} & {\scriptsize $[-0.019, -0.008]$} & {\scriptsize $[0.061, 0.084]$} & {\scriptsize $[0.088, 0.135]$} & {\scriptsize $[0.014, 0.041]$} & {\scriptsize $[0.056, 0.112]$} \\
+\addlinespace
+\multicolumn{9}{@{}l}{\textit{Category-pair task: face pairs}} \\
+Face--car$^{\dagger}$ & $100$ & $40$ & $-0.003$ & $-0.027$ & $0.024$ & $0.010$ & $0.201$ & $-0.191$ \\
+ &  &  & {\scriptsize $[-0.006, 0.000]$} & {\scriptsize $[-0.037, -0.017]$} & {\scriptsize $[0.015, 0.035]$} & {\scriptsize $[0.006, 0.015]$} & {\scriptsize $[0.144, 0.259]$} & {\scriptsize $[-0.249, -0.134]$} \\
+Face--house & $100$ & $69$ & $0.002$ & $-0.003$ & $0.005$ & $0.007$ & $0.079$ & $-0.072$ \\
+ &  &  & {\scriptsize $[0.001, 0.004]$} & {\scriptsize $[-0.014, 0.009]$} & {\scriptsize $[-0.007, 0.016]$} & {\scriptsize $[0.004, 0.011]$} & {\scriptsize $[0.036, 0.124]$} & {\scriptsize $[-0.117, -0.029]$} \\
+Face--chair & $100$ & $66$ & $0.013$ & $0.039$ & $-0.026$ & $0.038$ & $0.050$ & $-0.011$ \\
+ &  &  & {\scriptsize $[0.009, 0.019]$} & {\scriptsize $[0.021, 0.062]$} & {\scriptsize $[-0.049, -0.006]$} & {\scriptsize $[0.025, 0.054]$} & {\scriptsize $[0.009, 0.089]$} & {\scriptsize $[-0.053, 0.031]$} \\
+Face--TV$^{\dagger}$ & $100$ & $21$ & $0.003$ & $0.038$ & $-0.036$ & $0.010$ & $0.059$ & $-0.049$ \\
+ &  &  & {\scriptsize $[0.001, 0.005]$} & {\scriptsize $[0.021, 0.060]$} & {\scriptsize $[-0.057, -0.019]$} & {\scriptsize $[0.006, 0.013]$} & {\scriptsize $[0.024, 0.092]$} & {\scriptsize $[-0.083, -0.015]$} \\
+Mean, passing pairs & -- & -- & $0.008$ & $0.018$ & $-0.010$ & $0.023$ & $0.065$ & $-0.042$ \\
+ &  &  & {\scriptsize $[0.005, 0.011]$} & {\scriptsize $[0.007, 0.031]$} & {\scriptsize $[-0.024, 0.002]$} & {\scriptsize $[0.015, 0.032]$} & {\scriptsize $[0.035, 0.094]$} & {\scriptsize $[-0.072, -0.011]$} \\
+\addlinespace
+\multicolumn{9}{@{}l}{\textit{Category-pair task: object pairs}} \\
+Car--house$^{\dagger}$ & $59$ & $97$ & $0.028$ & $-0.011$ & $0.038$ & $0.217$ & $0.020$ & $0.197$ \\
+ &  &  & {\scriptsize $[0.004, 0.050]$} & {\scriptsize $[-0.025, 0.003]$} & {\scriptsize $[0.010, 0.065]$} & {\scriptsize $[0.158, 0.277]$} & {\scriptsize $[-0.004, 0.045]$} & {\scriptsize $[0.131, 0.260]$} \\
+Chair--TV$^{\dagger}$ & $100$ & $23$ & $0.029$ & $0.001$ & $0.029$ & $0.009$ & $0.082$ & $-0.073$ \\
+ &  &  & {\scriptsize $[0.015, 0.045]$} & {\scriptsize $[-0.015, 0.016]$} & {\scriptsize $[0.008, 0.051]$} & {\scriptsize $[-0.004, 0.022]$} & {\scriptsize $[0.044, 0.119]$} & {\scriptsize $[-0.112, -0.033]$} \\
+\bottomrule
+\end{tabular}
+\endgroup
+\par\vspace{0.4em}
+\begin{minipage}{\linewidth}
+\footnotesize\raggedright
+\textit{Note.} As Table~\ref{tab:symmetric_behaviour}, but costs are the mean upright-minus-inverted $P(\mathrm{correct})$, with $P(\mathrm{correct})$ averaged over the two answer orders (or the two prompts, in ``both orders'') in probability units. Accuracy is the percentage of upright Mooney images whose order-averaged $P(\mathrm{correct})$ exceeds 0.5. Not preregistered.
+\end{minipage}
+\end{table*}

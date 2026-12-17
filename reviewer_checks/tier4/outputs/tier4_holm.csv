@@ -1,0 +1,5 @@
+test,estimate,holm_level,holm_lower,tail,decision
+synthetic H1 afc thatcher cost,0.12181874999999998,0.9875,0.09679749999999994,0.0,SUPPORTED
+synthetic H2 afc thatcher - blur cost,0.10270625,0.9833333333333333,0.07689822916666653,0.0,SUPPORTED
+synthetic H3 afc face thatcher - object cost,0.1215187499999999,0.975,0.1015540625,0.0,SUPPORTED
+synthetic H4 single thatcher - blur cost,0.24385000000000012,0.95,0.21097656249999988,0.0,SUPPORTED

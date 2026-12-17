@@ -1,0 +1,189 @@
+
+====================================================================================================
+0. Validation: local MPS run vs the paper (CUDA)
+====================================================================================================
+4000 matched rows; P(face) r = 0.99998, max |diff| = 0.0245, classification agreement = 0.9998
+Representational FIE by stage, local vs paper (Table A3):
+                    0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18
+      contrast                                                                                                                                      
+local Greyscale  0.473  0.232  0.239  0.129  0.047  0.194  0.124  0.185  0.207  0.269  0.345  0.371  0.372  0.445  0.463  0.288  0.225  0.282  0.378
+      Mooney     0.346  0.178  0.192  0.114  0.121  0.146  0.208  0.247  0.272  0.302  0.308  0.271  0.286  0.459  0.496  0.386  0.328  0.373  0.388
+paper Greyscale  0.473  0.232  0.239  0.128  0.047  0.194  0.124  0.185  0.207  0.268  0.345  0.371  0.371  0.445  0.462  0.287  0.224  0.280  0.378
+      Mooney     0.346  0.178  0.192  0.114  0.121  0.146  0.208  0.247  0.272  0.302  0.308  0.271  0.286  0.459  0.495  0.386  0.328  0.373  0.387
+max |local - paper| = 0.0019
+
+====================================================================================================
+1. Rotation (180 deg) vs vertical reflection
+====================================================================================================
+Behaviour:
+       contrast  fie_p  fie_p_pval  fie_logodds  fie_logodds_pval  sep_logodds  sep_logodds_pval
+  gray, flipped 0.0252         0.0       0.4568               0.0       0.9550               0.0
+  gray, rotated 0.0225         0.0       0.4403               0.0       0.9913               0.0
+mooney, flipped 0.1317         0.0       1.2145               0.0       1.1803               0.0
+mooney, rotated 0.1343         0.0       1.2036               0.0       1.1597               0.0
+  gray: (reflection - rotation) FIE difference, log-odds = +0.016, p = 0.613
+  mooney: (reflection - rotation) FIE difference, log-odds = +0.011, p = 0.806
+Representational FIE by stage:
+stage               0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18
+contrast                                                                                                                                            
+gray, flipped    0.473  0.232  0.239  0.129  0.047  0.194  0.124  0.185  0.207  0.269  0.345  0.371  0.372  0.445  0.463  0.288  0.225  0.282  0.378
+gray, rotated    0.461  0.224  0.231  0.125  0.045  0.192  0.121  0.182  0.204  0.268  0.344  0.370  0.369  0.438  0.469  0.298  0.222  0.289  0.373
+mooney, flipped  0.346  0.178  0.192  0.114  0.121  0.146  0.208  0.247  0.272  0.302  0.308  0.271  0.286  0.459  0.496  0.386  0.328  0.373  0.388
+mooney, rotated  0.347  0.184  0.201  0.127  0.131  0.153  0.220  0.260  0.290  0.323  0.319  0.281  0.301  0.473  0.504  0.396  0.345  0.377  0.406
+  stage  0 gray  : per-image cost r(reflection, rotation) = 0.968
+  stage  0 mooney: per-image cost r(reflection, rotation) = 0.936
+  stage  7 gray  : per-image cost r(reflection, rotation) = 0.916
+  stage  7 mooney: per-image cost r(reflection, rotation) = 0.911
+  stage 13 gray  : per-image cost r(reflection, rotation) = 0.955
+  stage 13 mooney: per-image cost r(reflection, rotation) = 0.952
+
+====================================================================================================
+2. Scrambling order: Mooney-then-scramble vs scramble-then-Mooney (paper)
+====================================================================================================
+Behaviour:
+                        contrast  fie_p  fie_p_pval  fie_logodds  fie_logodds_pval  sep_logodds  sep_logodds_pval
+     Mooney intact (regenerated) 0.1410      0.0000       1.2575            0.0000       1.2026            0.0000
+             Greyscale scrambled 0.0184      0.0008       0.2301            0.0007       0.7483            0.0000
+  Mooney scrambled, Mooney first 0.0444      0.0002       0.2222            0.0001       0.2190            0.0001
+Mooney scrambled, scramble first 0.0231      0.0547       0.1035            0.0684       0.2163            0.0002
+  [Mooney intact (regenerated)] minus [Mooney scrambled, Mooney first]: log-odds FIE difference +1.035, p = 4.84e-25
+  [Mooney intact (regenerated)] minus [Mooney scrambled, scramble first]: log-odds FIE difference +1.154, p = 2.54e-28
+  [Mooney scrambled, Mooney first] minus [Mooney scrambled, scramble first]: log-odds FIE difference +0.119, p = 0.0776
+Representational FIE by stage:
+stage                                0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18
+contrast                                                                                                                                                             
+Greyscale scrambled               0.137  0.027  0.064  0.035  0.058  0.066  0.102  0.108  0.120  0.113  0.173  0.178  0.162  0.166  0.167 -0.007 -0.040 -0.025  0.029
+Mooney intact (regenerated)       0.355  0.179  0.196  0.122  0.127  0.151  0.214  0.255  0.280  0.309  0.313  0.276  0.296  0.473  0.509  0.406  0.348  0.388  0.412
+Mooney scrambled, Mooney first    0.043  0.021  0.019  0.000  0.013  0.017  0.018  0.029  0.025  0.037  0.037  0.024  0.026  0.041  0.058  0.069  0.052  0.068  0.054
+Mooney scrambled, scramble first  0.020  0.003  0.002  0.003  0.001  0.001  0.001  0.015  0.014  0.012  0.016  0.007  0.003  0.023  0.039  0.040  0.026  0.045  0.053
+Stages with Bonferroni p < .05:
+contrast
+Greyscale scrambled                 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,...
+Mooney intact (regenerated)         [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13,...
+Mooney scrambled, Mooney first            [0, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+Mooney scrambled, scramble first      [0, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18]
+Attenuation of the Mooney FIE by scrambling (intact minus scrambled), by stage:
+stage                          0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18
+            scrambled                                                                                                                                          
+attenuation Mooney-first    0.312  0.158  0.177  0.122  0.114  0.133  0.196  0.226  0.256  0.272  0.277  0.252  0.271  0.431  0.451  0.337  0.296  0.320  0.358
+            scramble-first  0.335  0.176  0.195  0.120  0.126  0.149  0.213  0.241  0.266  0.297  0.297  0.269  0.294  0.449  0.470  0.366  0.322  0.343  0.359
+p_bonf      Mooney-first    0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+            scramble-first  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+
+====================================================================================================
+3. De-aligned (jittered) faces and objects
+====================================================================================================
+Accuracy (P(correct) > .5) and mean P(face):
+                                   acc  p_face
+condition      is_face_stimulus               
+gray_flipped   False             1.000   0.093
+               True              1.000   0.933
+gray_intact    False             1.000   0.076
+               True              1.000   0.954
+mooney_flipped False             0.920   0.267
+               True              0.649   0.606
+mooney_intact  False             0.900   0.266
+               True              0.845   0.774
+Behaviour:
+contrast  fie_p  fie_p_pval  fie_logodds  fie_logodds_pval  sep_logodds  sep_logodds_pval
+    gray 0.0034      0.5332       0.0261            0.7043       0.6970               0.0
+  mooney 0.1673      0.0000       1.0948            0.0000       1.1165               0.0
+  Mooney amplification of the log-odds FIE: +1.069, p = 3.35e-19
+  Mooney amplification of the probability FIE: +0.1640, p = 6.21e-19
+Representational inversion effects, axis fitted on jittered calibration images:
+stage                   0      1      2      3      4      5      6      7      8      9      10     11     12     13     14     15     16     17     18
+          contrast                                                                                                                                      
+frac_face Greyscale  0.215  0.120  0.113  0.086  0.062  0.121  0.086  0.087  0.099  0.131  0.142  0.161  0.143  0.165  0.151  0.135  0.123  0.116  0.182
+          Mooney     0.126  0.095  0.104  0.072  0.069  0.081  0.104  0.107  0.127  0.136  0.122  0.102  0.110  0.162  0.166  0.116  0.100  0.128  0.140
+frac_fie  Greyscale  0.204  0.098  0.103  0.067  0.046  0.109  0.079  0.083  0.104  0.133  0.153  0.162  0.153  0.191  0.175  0.125  0.081  0.113  0.185
+          Mooney     0.122  0.094  0.101  0.070  0.067  0.080  0.101  0.106  0.126  0.133  0.120  0.101  0.106  0.159  0.163  0.114  0.100  0.125  0.136
+p_bonf    Greyscale  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+          Mooney     0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000  0.000
+Mooney amplification of the representational FIE (jittered):
+                  0      1      2      3      4      5      6      7      8      9       10      11      12      13      14      15      16      17      18
+stage          0.000  1.000  2.000  3.000  4.000  5.000  6.000  7.000  8.000  9.000  10.000  11.000  12.000  13.000  14.000  15.000  16.000  17.000  18.000
+amplification -0.227 -0.010 -0.005  0.007  0.054 -0.078  0.058  0.061  0.056  0.001  -0.090  -0.167  -0.126  -0.087  -0.033  -0.030   0.053   0.034  -0.132
+p              0.000  0.714  0.853  0.809  0.069  0.009  0.100  0.071  0.108  0.968   0.003   0.000   0.000   0.004   0.315   0.339   0.121   0.346   0.001
+p_bonf         0.000  1.000  1.000  1.000  1.000  0.169  1.000  1.000  1.000  1.000   0.055   0.000   0.000   0.080   1.000   1.000   1.000   1.000   0.010
+Pixel template on jittered images: Greyscale: face 0.025 of gap, FIE p = 0.000862; Mooney: face 0.013 of gap, FIE p = 0.165; separation d = 0.51
+PaliGemma encoder, jittered:
+encoder_layer           0      9      18     27
+          contrast                             
+fie_p     Greyscale  0.092  0.000  0.000  0.000
+          Mooney     0.072  0.000  0.000  0.000
+frac_face Greyscale -0.000  0.057  0.047  0.149
+          Mooney    -0.000  0.008  0.113  0.142
+frac_fie  Greyscale -0.000  0.055  0.054  0.152
+          Mooney    -0.000  0.007  0.109  0.138
+
+====================================================================================================
+4. PaliGemma's vision encoder (original stimuli)
+====================================================================================================
+encoder_layer           0      9      18     27
+          contrast                             
+face_cost Greyscale -0.000  0.055  0.113  0.296
+          Mooney    -0.001  0.009  0.201  0.396
+fie       Greyscale -0.001  0.052  0.123  0.319
+          Mooney    -0.001  0.008  0.193  0.376
+fie_p     Greyscale  0.842  0.000  0.000  0.000
+          Mooney     0.942  0.000  0.000  0.000
+frac_face Greyscale -0.001  0.103  0.088  0.112
+          Mooney    -0.002  0.017  0.156  0.150
+frac_fie  Greyscale -0.002  0.098  0.095  0.121
+          Mooney    -0.004  0.015  0.150  0.142
+Mooney amplification:
+ encoder_layer  amplification      p
+             0        -0.0004 0.0493
+             9        -0.0441 0.0000
+            18         0.0703 0.0000
+            27         0.0570 0.0073
+
+====================================================================================================
+5. Model inversion cost controlling for the pixel-template cost (original stimuli)
+====================================================================================================
+ stage image_type  fie_raw  fie_adjusted  fie_adjusted_p  pixel_slope  n_faces_matched  n_obj_matched  fie_matched  fie_matched_p
+     0       gray   0.4728        0.4798             0.0      -0.0201              227            223       0.4745            0.0
+     0     mooney   0.3462        0.3315             0.0       0.0176              224            223       0.3414            0.0
+     3       gray   0.1286        0.1315             0.0      -0.0085              227            223       0.1397            0.0
+     3     mooney   0.1141        0.0868             0.0       0.0328              224            223       0.1043            0.0
+     7       gray   0.1846        0.1832             0.0       0.0043              227            223       0.1880            0.0
+     7     mooney   0.2470        0.2352             0.0       0.0143              224            223       0.2375            0.0
+    10       gray   0.3454        0.3472             0.0      -0.0049              227            223       0.3459            0.0
+    10     mooney   0.3077        0.3024             0.0       0.0064              224            223       0.2993            0.0
+    13       gray   0.4455        0.4528             0.0      -0.0210              227            223       0.4406            0.0
+    13     mooney   0.4594        0.4410             0.0       0.0220              224            223       0.4478            0.0
+    16       gray   0.2247        0.2222             0.0       0.0069              227            223       0.2170            0.0
+    16     mooney   0.3282        0.3232             0.0       0.0060              224            223       0.3115            0.0
+
+====================================================================================================
+6. Paper's steering effects vs each image's starting projection (stage 7)
+====================================================================================================
+Greyscale faces with overlapping start projection [0.24, 1.61]: inverted 2.231 (n=48) vs upright 1.336 (n=45), p = 3.21e-14
+category             term    beta     se      p
+   faces        intercept  0.5610 0.1445 0.0003
+   faces start_projection -0.2733 0.1350 0.0484
+   faces         inverted  0.6632 0.0541 0.0000
+   faces           mooney  0.2866 0.0705 0.0002
+   faces    start_logodds  0.3733 0.0378 0.0000
+ objects        intercept  1.3385 0.2328 0.0000
+ objects start_projection  0.3665 0.1102 0.0017
+ objects         inverted -0.0348 0.0306 0.2615
+ objects           mooney -0.2046 0.1729 0.2423
+ objects    start_logodds  0.1324 0.0442 0.0043
+
+====================================================================================================
+7. Where the remaining answer probability goes (top-5 tokens, original stimuli)
+====================================================================================================
+Mean probability per stimulus among top-5 tokens:
+'face'       0.3210
+'object'     0.2930
+'FACE'       0.0380
+'OBJECT'     0.0098
+'yes'        0.0085
+'neither'    0.0057
+' FACE'      0.0025
+'no'         0.0025
+'objects'    0.0020
+'both'       0.0019
+' OBJECT'    0.0019
+'objet'      0.0007

@@ -1,0 +1,89 @@
+Confirmatory (Holm over 8)
+
+    model                               test  estimate  p_one_sided  ci95_low  ci95_high  ci90_low  ci90_high  p_holm      decision
+paligemma               H1 afc thatcher cost    0.6125          0.0    0.5640     0.6610    0.5719     0.6531     0.0     SUPPORTED
+paligemma        H2 afc thatcher - blur cost    0.2900          0.0    0.2269     0.3531    0.2371     0.3429     0.0     SUPPORTED
+paligemma H3 afc face thatcher - object cost    0.5225          0.0    0.4409     0.6041    0.4541     0.5909     0.0     SUPPORTED
+paligemma     H4 single thatcher - blur cost    0.1675          0.0    0.1049     0.2301    0.1150     0.2200     0.0     SUPPORTED
+     qwen               H1 afc thatcher cost    0.3575          0.0    0.3045     0.4105    0.3131     0.4019     0.0     SUPPORTED
+     qwen        H2 afc thatcher - blur cost   -0.1775          1.0   -0.2512    -0.1038   -0.2393    -0.1157     1.0 not supported
+     qwen H3 afc face thatcher - object cost    0.2675          0.0    0.1744     0.3606    0.1894     0.3456     0.0     SUPPORTED
+     qwen     H4 single thatcher - blur cost   -0.2450          1.0   -0.3084    -0.1816   -0.2982    -0.1918     1.0 not supported
+
+Realised upright match (90% CI within +-0.05 = matched)
+
+    model                       statistic  estimate  p_one_sided  ci95_low  ci95_high  ci90_low  ci90_high  matched
+paligemma        afc thatcher - blur (up)   -0.0025       0.5644   -0.0110     0.0060   -0.0096     0.0046     True
+paligemma afc face thatcher - object (up)    0.1100       0.0000    0.0649     0.1551    0.0722     0.1478    False
+paligemma     single thatcher - blur (up)    0.0200       0.0045    0.0062     0.0338    0.0084     0.0316     True
+     qwen        afc thatcher - blur (up)    0.0725       0.0001    0.0374     0.1076    0.0431     0.1019    False
+     qwen afc face thatcher - object (up)    0.1150       0.0000    0.0609     0.1691    0.0697     0.1603    False
+     qwen     single thatcher - blur (up)   -0.0050       0.4802   -0.0189     0.0089   -0.0167     0.0067     True
+
+Secondary
+
+    model                                statistic  estimate
+paligemma               paired acc afc_thatcher_up    0.9950
+paligemma              paired acc afc_thatcher_inv    0.3825
+paligemma                   paired acc afc_blur_up    0.9975
+paligemma                  paired acc afc_blur_inv    0.6750
+paligemma            paired acc single_thatcher_up    0.9975
+paligemma           paired acc single_thatcher_inv    0.5625
+paligemma                paired acc single_blur_up    0.9775
+paligemma               paired acc single_blur_inv    0.7100
+paligemma       paired acc afc_object_up (objects)    0.8850
+paligemma      paired acc afc_object_inv (objects)    0.7950
+paligemma               mean P(yes) normal face up    0.1878
+paligemma             mean P(yes) thatcher face up    0.7021
+paligemma                mean P(left) afc faces up    0.3775
+paligemma               pooled AUC afc thatcher up    0.9835
+paligemma  mean paired logodds L-R afc thatcher up    2.1898
+paligemma                   pooled AUC afc blur up    0.9998
+paligemma      mean paired logodds L-R afc blur up    5.7175
+paligemma            pooled AUC single thatcher up    0.9762
+paligemma                pooled AUC single blur up    0.8869
+paligemma                 pooled AUC afc object up    0.8996
+paligemma              mean P(yes) normal face inv    0.7543
+paligemma            mean P(yes) thatcher face inv    0.7584
+paligemma               mean P(left) afc faces inv    0.2582
+paligemma              pooled AUC afc thatcher inv    0.4240
+paligemma mean paired logodds L-R afc thatcher inv   -0.1062
+paligemma                  pooled AUC afc blur inv    0.7170
+paligemma     mean paired logodds L-R afc blur inv    0.6355
+paligemma           pooled AUC single thatcher inv    0.5197
+paligemma               pooled AUC single blur inv    0.6274
+paligemma                pooled AUC afc object inv    0.7843
+paligemma                       answer mass median    0.8854
+paligemma                          answer mass min    0.7704
+     qwen               paired acc afc_thatcher_up    0.9600
+     qwen              paired acc afc_thatcher_inv    0.6025
+     qwen                   paired acc afc_blur_up    0.8875
+     qwen                  paired acc afc_blur_inv    0.3525
+     qwen            paired acc single_thatcher_up    0.9875
+     qwen           paired acc single_thatcher_inv    0.6975
+     qwen                paired acc single_blur_up    0.9925
+     qwen               paired acc single_blur_inv    0.4575
+     qwen       paired acc afc_object_up (objects)    0.8450
+     qwen      paired acc afc_object_inv (objects)    0.7550
+     qwen               mean P(yes) normal face up    0.0520
+     qwen             mean P(yes) thatcher face up    0.4521
+     qwen                mean P(left) afc faces up    0.3535
+     qwen               pooled AUC afc thatcher up    0.9445
+     qwen  mean paired logodds L-R afc thatcher up    2.1863
+     qwen                   pooled AUC afc blur up    0.8702
+     qwen      mean paired logodds L-R afc blur up    1.3649
+     qwen            pooled AUC single thatcher up    0.9345
+     qwen                pooled AUC single blur up    0.9816
+     qwen                 pooled AUC afc object up    0.7814
+     qwen              mean P(yes) normal face inv    0.6820
+     qwen            mean P(yes) thatcher face inv    0.7348
+     qwen               mean P(left) afc faces inv    0.3184
+     qwen              pooled AUC afc thatcher inv    0.5879
+     qwen mean paired logodds L-R afc thatcher inv    0.1651
+     qwen                  pooled AUC afc blur inv    0.3723
+     qwen     mean paired logodds L-R afc blur inv   -0.2964
+     qwen           pooled AUC single thatcher inv    0.5974
+     qwen               pooled AUC single blur inv    0.4958
+     qwen                pooled AUC afc object inv    0.7080
+     qwen                       answer mass median    0.9869
+     qwen                          answer mass min    0.8685

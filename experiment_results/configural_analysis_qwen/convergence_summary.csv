@@ -1,0 +1,9 @@
+method,condition,fie_cohens_d
+Cosine Sim,Overall,1.2280729518375848
+Cosine Sim,Gray,2.509617048614275
+Cosine Sim,Mooney,1.763537708981624
+Cosine Sim,Scrambled,0.475429234938387
+P(face),Overall,0.34557136290939666
+P(face),Gray,0.7569197246340915
+P(face),Mooney,0.605348353154142
+P(face),Scrambled,0.07403252248786113

@@ -1,0 +1,7 @@
+revision d1d8734c9c3ad0ccfeea4afc270faa356c2ba515
+which_face_altered | pixel_values (1, 3, 224, 224) | tail 'One of these two faces has been altered. Which one is altered? Answer left or right.\n' | ids ([1672, 7850, 28832], [1331, 6818, 28003]) | p 0.175544 0.175544 mass 0.881
+which_face_altered | pixel_values (1, 3, 224, 224) | tail 'One of these two faces has been altered. Which one is altered? Answer left or right.\n' | ids ([1672, 7850, 28832], [1331, 6818, 28003]) | p 0.079786 0.079786 mass 0.889
+face_distorted | pixel_values (1, 3, 224, 224) | tail '<image><image><image><image><image><image><image><image><bos>Is this face distorted? Answer yes or no.\n' | ids ([3276, 3553, 17480], [956, 1294, 5349]) | p 0.047784 0.047784 mass 0.855
+face_distorted | pixel_values (1, 3, 224, 224) | tail '<image><image><image><image><image><image><image><image><bos>Is this face distorted? Answer yes or no.\n' | ids ([3276, 3553, 17480], [956, 1294, 5349]) | p 0.808057 0.808057 mass 0.900
+which_image_altered | pixel_values (1, 3, 224, 224) | tail 'One of these two images has been altered. Which one is altered? Answer left or right.\n' | ids ([1672, 7850, 28832], [1331, 6818, 28003]) | p 0.196831 0.196831 mass 0.862
+which_image_altered | pixel_values (1, 3, 224, 224) | tail 'One of these two images has been altered. Which one is altered? Answer left or right.\n' | ids ([1672, 7850, 28832], [1331, 6818, 28003]) | p 0.222704 0.222704 mass 0.858

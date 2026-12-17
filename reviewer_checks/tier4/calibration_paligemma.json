@@ -1,0 +1,89 @@
+{
+ "n_faces": 85,
+ "n_objects": 100,
+ "target_afc_thatcher": 0.9882352941176471,
+ "target_single_thatcher": 1.0,
+ "ceiling_afc": true,
+ "ceiling_single": true,
+ "afc_blur_sigma": 10.0,
+ "afc_blur_sigma_value": 1.0,
+ "afc_blur_sigma_within_tol": true,
+ "afc_blur_sigma_grid": {
+  "0.5": 0.5176470588235295,
+  "1.0": 0.7294117647058823,
+  "1.5": 0.8823529411764706,
+  "2.0": 0.9529411764705882,
+  "3.0": 0.9529411764705882,
+  "4.0": 0.9529411764705882,
+  "6.0": 0.9764705882352941,
+  "8.0": 0.9764705882352941,
+  "10.0": 1.0
+ },
+ "single_blur_sigma": 1.5,
+ "single_blur_sigma_value": 1.0,
+ "single_blur_sigma_within_tol": true,
+ "single_blur_sigma_grid": {
+  "0.5": 0.8,
+  "1.0": 0.9529411764705882,
+  "1.5": 1.0,
+  "2.0": 1.0,
+  "3.0": 1.0,
+  "4.0": 1.0,
+  "6.0": 1.0,
+  "8.0": 1.0,
+  "10.0": 1.0
+ },
+ "object_k": 1.75,
+ "object_k_value": 0.92,
+ "object_k_within_tol": false,
+ "object_k_grid": {
+  "0.75": 0.74,
+  "1.0": 0.74,
+  "1.25": 0.81,
+  "1.5": 0.86,
+  "1.75": 0.92,
+  "2.0": 0.92
+ },
+ "extension_triggered": true,
+ "base_grid_choice": {
+  "n_faces": 85,
+  "n_objects": 100,
+  "target_afc_thatcher": 0.9882352941176471,
+  "target_single_thatcher": 1.0,
+  "ceiling_afc": true,
+  "ceiling_single": true,
+  "afc_blur_sigma": 6.0,
+  "afc_blur_sigma_value": 0.9764705882352941,
+  "afc_blur_sigma_within_tol": true,
+  "afc_blur_sigma_grid": {
+   "1.0": 0.7294117647058823,
+   "1.5": 0.8823529411764706,
+   "2.0": 0.9529411764705882,
+   "3.0": 0.9529411764705882,
+   "4.0": 0.9529411764705882,
+   "6.0": 0.9764705882352941
+  },
+  "single_blur_sigma": 1.5,
+  "single_blur_sigma_value": 1.0,
+  "single_blur_sigma_within_tol": true,
+  "single_blur_sigma_grid": {
+   "1.0": 0.9529411764705882,
+   "1.5": 1.0,
+   "2.0": 1.0,
+   "3.0": 1.0,
+   "4.0": 1.0,
+   "6.0": 1.0
+  },
+  "object_k": 1.75,
+  "object_k_value": 0.92,
+  "object_k_within_tol": false,
+  "object_k_grid": {
+   "1.0": 0.74,
+   "1.25": 0.81,
+   "1.5": 0.86,
+   "1.75": 0.92
+  },
+  "extension_triggered": true
+ },
+ "final": true
+}

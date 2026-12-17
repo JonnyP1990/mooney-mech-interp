@@ -1,0 +1,15 @@
+2026-12-04T19:03:21Z
+c43f2dc70dd96e20a11922b95575a68d59f414819292339126dfe51efbece418  docs/superpowers/specs/2026-12-04-detection-task-design.md
+027b3d5db64dfef993dc38a9538a8f510cc561fb5fe197bf386eccdac1c0fe94  followups/detection_task/det_config.py
+61fa4fb1d98a856e08fb43868b0c2615eddb8665cf766e2292fef4e42048a7e7  followups/detection_task/det_measures.py
+3d4b5b91212fe6f7b9f6589a1f1e248c5fa878ab19d7aaa086147c985174abe5  followups/detection_task/det_analyse.py
+cb855c5588392298f5b835c0fd092d958df2428ea651a782a4525b0304d3ffa2  followups/detection_task/make_runs.py
+914de0865dfc159b36b3b51c0006da7215b2ec34a034fafd6c7fe1071199afd8  followups/detection_task/outputs/runs.csv
+9219349773a76f5da283faff6de40b7802ff1f528acbe6a4947118d50bcbb1d8  followups/symmetric_task/outputs/manifest.csv
+42366d8815cc0b71e4b22f2c9f71b182cef15e2bcd2724390e4fdb23864644ed  followups/detection_task/outputs/precheck.csv
+NOTE: before the freeze only precheck.csv (answer mass and top-5 tokens for 20 images outside the sample) was inspected; no behaviour on manifest images was collected.
+ADDENDUM 2026-12-04T19:19:25Z (written after the main run and analysis; not part of the freeze):
+5b0de31f3eee7354504b89a0efb3794386f49fbe2e8d90170bd911575e846658  followups/detection_task/run_detection.py  mtime 2026-12-04T19:01:04Z
+2695e16ad499b58c677395c8346987de4fa73f6408d2786d84dfdc1cf2e2e20e  followups/detection_task/outputs/behaviour.csv  mtime 2026-12-04T19:18:28Z
+3d4b5b91212fe6f7b9f6589a1f1e248c5fa878ab19d7aaa086147c985174abe5  followups/detection_task/det_analyse.py  mtime 2026-12-04T18:57:25Z
+det_analyse.py hash matches the frozen hash if unchanged since the freeze.

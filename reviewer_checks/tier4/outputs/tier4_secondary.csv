@@ -1,0 +1,65 @@
+model,statistic,estimate
+paligemma,paired acc afc_thatcher_up,0.995
+paligemma,paired acc afc_thatcher_inv,0.3825
+paligemma,paired acc afc_blur_up,0.9975
+paligemma,paired acc afc_blur_inv,0.675
+paligemma,paired acc single_thatcher_up,0.9975
+paligemma,paired acc single_thatcher_inv,0.5625
+paligemma,paired acc single_blur_up,0.9775
+paligemma,paired acc single_blur_inv,0.71
+paligemma,paired acc afc_object_up (objects),0.885
+paligemma,paired acc afc_object_inv (objects),0.795
+paligemma,mean P(yes) normal face up,0.18779160386448823
+paligemma,mean P(yes) thatcher face up,0.7020880822821018
+paligemma,mean P(left) afc faces up,0.377495828306977
+paligemma,pooled AUC afc thatcher up,0.98351875
+paligemma,mean paired logodds L-R afc thatcher up,2.189825505823889
+paligemma,pooled AUC afc blur up,0.9998
+paligemma,mean paired logodds L-R afc blur up,5.71747348440603
+paligemma,pooled AUC single thatcher up,0.97624375
+paligemma,pooled AUC single blur up,0.8869437499999999
+paligemma,pooled AUC afc object up,0.899575
+paligemma,mean P(yes) normal face inv,0.7543444551343498
+paligemma,mean P(yes) thatcher face inv,0.7583857933288525
+paligemma,mean P(left) afc faces inv,0.25820738968978446
+paligemma,pooled AUC afc thatcher inv,0.42404374999999994
+paligemma,mean paired logodds L-R afc thatcher inv,-0.10617093334121241
+paligemma,pooled AUC afc blur inv,0.7170000000000001
+paligemma,mean paired logodds L-R afc blur inv,0.6354564520846296
+paligemma,pooled AUC single thatcher inv,0.51973125
+paligemma,pooled AUC single blur inv,0.6274437499999999
+paligemma,pooled AUC afc object inv,0.7843
+paligemma,answer mass median,0.8854337073862553
+paligemma,answer mass min,0.7704485058784485
+qwen,paired acc afc_thatcher_up,0.96
+qwen,paired acc afc_thatcher_inv,0.6025
+qwen,paired acc afc_blur_up,0.8875
+qwen,paired acc afc_blur_inv,0.3525
+qwen,paired acc single_thatcher_up,0.9875
+qwen,paired acc single_thatcher_inv,0.6975
+qwen,paired acc single_blur_up,0.9925
+qwen,paired acc single_blur_inv,0.4575
+qwen,paired acc afc_object_up (objects),0.845
+qwen,paired acc afc_object_inv (objects),0.755
+qwen,mean P(yes) normal face up,0.0519536789970689
+qwen,mean P(yes) thatcher face up,0.4521193198600562
+qwen,mean P(left) afc faces up,0.35345334780274884
+qwen,pooled AUC afc thatcher up,0.9444812499999999
+qwen,mean paired logodds L-R afc thatcher up,2.186277546161145
+qwen,pooled AUC afc blur up,0.8702374999999999
+qwen,mean paired logodds L-R afc blur up,1.364894621196226
+qwen,pooled AUC single thatcher up,0.93448125
+qwen,pooled AUC single blur up,0.9816374999999999
+qwen,pooled AUC afc object up,0.7813749999999999
+qwen,mean P(yes) normal face inv,0.6820120036485113
+qwen,mean P(yes) thatcher face inv,0.734761174264505
+qwen,mean P(left) afc faces inv,0.3184060283496402
+qwen,pooled AUC afc thatcher inv,0.58793125
+qwen,mean paired logodds L-R afc thatcher inv,0.16513702609854078
+qwen,pooled AUC afc blur inv,0.37234999999999996
+qwen,mean paired logodds L-R afc blur inv,-0.29640728498552227
+qwen,pooled AUC single thatcher inv,0.5973875
+qwen,pooled AUC single blur inv,0.49579375000000003
+qwen,pooled AUC afc object inv,0.7080249999999999
+qwen,answer mass median,0.986917182803154
+qwen,answer mass min,0.8685496039688587
